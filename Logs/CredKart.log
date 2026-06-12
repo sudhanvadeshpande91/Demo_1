@@ -1,0 +1,1408 @@
+2026-06-10 20:05:11,536 - INFO -test_login_excel_ddt_004 -26 - Testcase test_login_excel_ddt_004 started
+2026-06-10 20:05:11,537 - INFO -test_login_excel_ddt_004 -28 - Reading data from excel
+2026-06-10 20:05:11,554 - INFO -test_login_excel_ddt_004 -30 - Number of total rows 5
+2026-06-10 20:05:14,562 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-10 20:05:14,598 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-10 20:05:14,732 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-10 20:05:14,881 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-10 20:05:15,324 - INFO -test_login_excel_ddt_004 -46 - Checking login status
+2026-06-10 20:05:15,662 - INFO -test_login_excel_ddt_004 -26 - Testcase test_login_excel_ddt_004 started
+2026-06-10 20:05:15,662 - INFO -test_login_excel_ddt_004 -28 - Reading data from excel
+2026-06-10 20:05:15,675 - INFO -test_login_excel_ddt_004 -30 - Number of total rows 5
+2026-06-10 20:05:16,348 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-10 20:05:16,414 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-10 20:05:16,813 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-10 20:05:16,919 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-10 20:05:17,272 - INFO -test_login_excel_ddt_004 -46 - Checking login status
+2026-06-10 22:56:59,903 - INFO -test_login_excel_ddt_004 -26 - Testcase test_login_excel_ddt_004 started
+2026-06-10 22:57:00,011 - INFO -test_login_excel_ddt_004 -28 - Reading data from excel
+2026-06-10 22:57:00,239 - INFO -test_login_excel_ddt_004 -30 - Number of total rows 5
+2026-06-10 22:57:04,131 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-10 22:57:04,174 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-10 22:57:05,012 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-10 22:57:05,184 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-10 22:57:06,016 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-10 22:57:06,016 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-10 22:57:15,846 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-10 22:57:15,900 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-10 22:57:16,052 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-10 22:57:16,170 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-10 22:57:16,959 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-10 22:57:16,960 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-10 22:57:17,630 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-10 22:57:17,689 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-10 22:57:17,807 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-10 22:57:17,949 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-10 22:57:18,388 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-10 22:57:18,388 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-10 22:57:19,028 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-10 22:57:19,100 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-10 22:57:19,223 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-10 22:57:19,363 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-10 22:57:19,868 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-10 22:57:19,868 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-10 22:57:20,348 - INFO -test_login_excel_ddt_004 -74 - Some testcases are FAILED
+2026-06-10 22:57:21,154 - INFO -test_login_excel_ddt_004 -26 - Testcase test_login_excel_ddt_004 started
+2026-06-10 22:57:21,154 - INFO -test_login_excel_ddt_004 -28 - Reading data from excel
+2026-06-10 22:57:21,208 - INFO -test_login_excel_ddt_004 -30 - Number of total rows 5
+2026-06-10 22:57:21,983 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-10 22:57:22,032 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-10 22:57:22,251 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-10 22:57:22,558 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-10 22:57:23,864 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-10 22:57:23,865 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-10 22:57:24,645 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-10 22:57:24,706 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-10 22:57:24,896 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-10 22:57:25,036 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-10 22:57:25,432 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-10 22:57:25,433 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-10 22:57:26,015 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-10 22:57:26,086 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-10 22:57:26,228 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-10 22:57:26,385 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-10 22:57:27,011 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-10 22:57:27,012 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-10 22:57:28,604 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-10 22:57:28,667 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-10 22:57:28,808 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-10 22:57:28,956 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-10 22:57:35,335 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-10 22:57:35,336 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-10 22:57:35,648 - INFO -test_login_excel_ddt_004 -74 - Some testcases are FAILED
+2026-06-11 15:15:46,439 - WARNING -_process_logs -151 - The chromedriver version (148.0.7778.178) detected in PATH at C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\Scripts\chromedriver.exe might not be compatible with the detected chrome version (149.0.7827.54); currently, chromedriver 149.0.7827.55 is recommended for chrome 149.*, so it is advised to delete the driver in PATH and retry
+2026-06-11 15:15:46,439 - WARNING -_process_logs -151 - The chromedriver version (148.0.7778.178) detected in PATH at C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\Scripts\chromedriver.exe might not be compatible with the detected chrome version (149.0.7827.54); currently, chromedriver 149.0.7827.55 is recommended for chrome 149.*, so it is advised to delete the driver in PATH and retry
+2026-06-11 15:16:03,555 - INFO -test_login_excel_ddt_004 -26 - Testcase test_login_excel_ddt_004 started
+2026-06-11 15:16:03,555 - INFO -test_login_excel_ddt_004 -26 - Testcase test_login_excel_ddt_004 started
+2026-06-11 15:16:03,555 - INFO -test_login_excel_ddt_004 -28 - Reading data from excel
+2026-06-11 15:16:03,555 - INFO -test_login_excel_ddt_004 -28 - Reading data from excel
+2026-06-11 15:16:04,027 - INFO -test_login_excel_ddt_004 -30 - Number of total rows 5
+2026-06-11 15:16:04,027 - INFO -test_login_excel_ddt_004 -30 - Number of total rows 5
+2026-06-11 15:16:06,766 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:16:06,766 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:16:06,855 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-11 15:16:06,855 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-11 15:16:08,249 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:16:08,249 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:16:08,456 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:16:08,456 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:16:09,201 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:16:09,201 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:16:09,202 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:16:09,202 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:16:18,689 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:16:18,689 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:16:18,725 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-11 15:16:18,725 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-11 15:16:22,089 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:16:22,089 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:16:22,189 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:16:22,189 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:16:22,884 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:16:22,884 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:16:22,885 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:16:22,885 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:16:26,993 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:16:26,993 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:16:27,041 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-11 15:16:27,041 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-11 15:16:27,311 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:16:27,311 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:16:27,457 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:16:27,457 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:16:28,234 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:16:28,234 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:16:28,236 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:16:28,236 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:16:29,130 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:16:29,130 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:16:29,164 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-11 15:16:29,164 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-11 15:16:29,269 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:16:29,269 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:16:29,395 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:16:29,395 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:16:30,108 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:16:30,108 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:16:30,108 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:16:30,108 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:16:30,439 - INFO -test_login_excel_ddt_004 -74 - Some testcases are FAILED
+2026-06-11 15:16:30,439 - INFO -test_login_excel_ddt_004 -74 - Some testcases are FAILED
+2026-06-11 15:16:32,038 - INFO -test_login_excel_ddt_004 -26 - Testcase test_login_excel_ddt_004 started
+2026-06-11 15:16:32,038 - INFO -test_login_excel_ddt_004 -26 - Testcase test_login_excel_ddt_004 started
+2026-06-11 15:16:32,038 - INFO -test_login_excel_ddt_004 -28 - Reading data from excel
+2026-06-11 15:16:32,038 - INFO -test_login_excel_ddt_004 -28 - Reading data from excel
+2026-06-11 15:16:32,044 - INFO -test_login_excel_ddt_004 -30 - Number of total rows 5
+2026-06-11 15:16:32,044 - INFO -test_login_excel_ddt_004 -30 - Number of total rows 5
+2026-06-11 15:16:32,713 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:16:32,713 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:16:32,767 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-11 15:16:32,767 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-11 15:16:32,907 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:16:32,907 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:16:33,080 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:16:33,080 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:16:33,809 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:16:33,809 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:16:33,809 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:16:33,809 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:16:34,557 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:16:34,557 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:16:34,608 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-11 15:16:34,608 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-11 15:16:34,806 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:16:34,806 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:16:34,921 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:16:34,921 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:16:35,613 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:16:35,613 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:16:35,613 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:16:35,613 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:16:36,562 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:16:36,562 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:16:36,592 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-11 15:16:36,592 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-11 15:16:36,691 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:16:36,691 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:16:36,823 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:16:36,823 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:16:37,529 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:16:37,529 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:16:37,530 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:16:37,530 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:16:38,345 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:16:38,345 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:16:38,395 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-11 15:16:38,395 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-11 15:16:38,517 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:16:38,517 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:16:38,643 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:16:38,643 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:16:39,364 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:16:39,364 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:16:39,365 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:16:39,365 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:16:39,570 - INFO -test_login_excel_ddt_004 -74 - Some testcases are FAILED
+2026-06-11 15:16:39,570 - INFO -test_login_excel_ddt_004 -74 - Some testcases are FAILED
+2026-06-11 15:16:48,486 - WARNING -_process_logs -151 - The chromedriver version (148.0.7778.178) detected in PATH at C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\Scripts\chromedriver.exe might not be compatible with the detected chrome version (149.0.7827.54); currently, chromedriver 149.0.7827.55 is recommended for chrome 149.*, so it is advised to delete the driver in PATH and retry
+2026-06-11 15:16:48,486 - WARNING -_process_logs -151 - The chromedriver version (148.0.7778.178) detected in PATH at C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\Scripts\chromedriver.exe might not be compatible with the detected chrome version (149.0.7827.54); currently, chromedriver 149.0.7827.55 is recommended for chrome 149.*, so it is advised to delete the driver in PATH and retry
+2026-06-11 15:16:50,704 - INFO -test_verify_credkart_url_001 -158 - Testcase test_verify_credkart_url_001 is started
+2026-06-11 15:16:50,704 - INFO -test_verify_credkart_url_001 -158 - Testcase test_verify_credkart_url_001 is started
+2026-06-11 15:16:55,786 - INFO -test_verify_credkart_url_001 -160 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:16:55,786 - INFO -test_verify_credkart_url_001 -160 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:16:55,786 - INFO -test_verify_credkart_url_001 -161 - Checking driver title
+2026-06-11 15:16:55,786 - INFO -test_verify_credkart_url_001 -161 - Checking driver title
+2026-06-11 15:16:55,804 - INFO -test_verify_credkart_url_001 -163 - Testcase test_verify_credkart_url_001 is PASSED
+2026-06-11 15:16:55,804 - INFO -test_verify_credkart_url_001 -163 - Testcase test_verify_credkart_url_001 is PASSED
+2026-06-11 15:16:55,804 - INFO -test_verify_credkart_url_001 -164 - Taking screenshot
+2026-06-11 15:16:55,804 - INFO -test_verify_credkart_url_001 -164 - Taking screenshot
+2026-06-11 15:17:14,531 - INFO -test_verify_credkart_url_001 -171 - Testcase test_verify_credkart_url_001 is completed.
+2026-06-11 15:17:14,531 - INFO -test_verify_credkart_url_001 -171 - Testcase test_verify_credkart_url_001 is completed.
+2026-06-11 15:17:14,534 - INFO -test_credkart_login_002 -179 - Testcase test_credkart_login_002 is STARTED
+2026-06-11 15:17:14,534 - INFO -test_credkart_login_002 -179 - Testcase test_credkart_login_002 is STARTED
+2026-06-11 15:17:15,016 - INFO -test_credkart_login_002 -181 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:17:15,016 - INFO -test_credkart_login_002 -181 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:17:15,047 - INFO -test_credkart_login_002 -179 - Testcase test_credkart_login_002 is STARTED
+2026-06-11 15:17:15,047 - INFO -test_credkart_login_002 -179 - Testcase test_credkart_login_002 is STARTED
+2026-06-11 15:17:15,451 - INFO -test_credkart_login_002 -181 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:17:15,451 - INFO -test_credkart_login_002 -181 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:17:15,562 - INFO -test_Credekart_registration_003 -216 - Testcase test_Credekart_registration_003 is STARTED
+2026-06-11 15:17:15,562 - INFO -test_Credekart_registration_003 -216 - Testcase test_Credekart_registration_003 is STARTED
+2026-06-11 15:17:15,994 - INFO -test_Credekart_registration_003 -218 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:17:15,994 - INFO -test_Credekart_registration_003 -218 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:17:16,042 - INFO -test_Credekart_registration_003 -221 - Entering fake username alexandercontreras and mail data oanderson@example.net
+2026-06-11 15:17:16,042 - INFO -test_Credekart_registration_003 -221 - Entering fake username alexandercontreras and mail data oanderson@example.net
+2026-06-11 15:17:16,043 - INFO -test_Credekart_registration_003 -226 - Entering fake username alexandercontreras
+2026-06-11 15:17:16,043 - INFO -test_Credekart_registration_003 -226 - Entering fake username alexandercontreras
+2026-06-11 15:17:16,062 - INFO -test_Credekart_registration_003 -216 - Testcase test_Credekart_registration_003 is STARTED
+2026-06-11 15:17:16,062 - INFO -test_Credekart_registration_003 -216 - Testcase test_Credekart_registration_003 is STARTED
+2026-06-11 15:17:16,494 - INFO -test_Credekart_registration_003 -218 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:17:16,494 - INFO -test_Credekart_registration_003 -218 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:17:16,505 - INFO -test_Credekart_registration_003 -221 - Entering fake username josewilliams and mail data michaelmorris@example.com
+2026-06-11 15:17:16,505 - INFO -test_Credekart_registration_003 -221 - Entering fake username josewilliams and mail data michaelmorris@example.com
+2026-06-11 15:17:16,506 - INFO -test_Credekart_registration_003 -226 - Entering fake username josewilliams
+2026-06-11 15:17:16,506 - INFO -test_Credekart_registration_003 -226 - Entering fake username josewilliams
+2026-06-11 15:21:23,629 - WARNING -_process_logs -151 - The chromedriver version (148.0.7778.178) detected in PATH at C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\Scripts\chromedriver.exe might not be compatible with the detected chrome version (149.0.7827.54); currently, chromedriver 149.0.7827.55 is recommended for chrome 149.*, so it is advised to delete the driver in PATH and retry
+2026-06-11 15:21:23,629 - WARNING -_process_logs -151 - The chromedriver version (148.0.7778.178) detected in PATH at C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\Scripts\chromedriver.exe might not be compatible with the detected chrome version (149.0.7827.54); currently, chromedriver 149.0.7827.55 is recommended for chrome 149.*, so it is advised to delete the driver in PATH and retry
+2026-06-11 15:21:25,014 - INFO -test_login_excel_ddt_004 -26 - Testcase test_login_excel_ddt_004 started
+2026-06-11 15:21:25,014 - INFO -test_login_excel_ddt_004 -26 - Testcase test_login_excel_ddt_004 started
+2026-06-11 15:21:25,015 - INFO -test_login_excel_ddt_004 -28 - Reading data from excel
+2026-06-11 15:21:25,015 - INFO -test_login_excel_ddt_004 -28 - Reading data from excel
+2026-06-11 15:21:25,030 - INFO -test_login_excel_ddt_004 -30 - Number of total rows 5
+2026-06-11 15:21:25,030 - INFO -test_login_excel_ddt_004 -30 - Number of total rows 5
+2026-06-11 15:21:29,924 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:21:29,924 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:21:29,981 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-11 15:21:29,981 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-11 15:21:30,431 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:21:30,431 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:21:30,611 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:21:30,611 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:21:32,124 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:21:32,124 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:21:32,124 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:21:32,124 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:21:32,999 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:21:32,999 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:21:33,038 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-11 15:21:33,038 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-11 15:21:33,142 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:21:33,142 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:21:33,254 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:21:33,254 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:21:34,523 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:21:34,523 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:21:34,523 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:21:34,523 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:21:35,673 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:21:35,673 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:21:35,707 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-11 15:21:35,707 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-11 15:21:35,814 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:21:35,814 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:21:35,936 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:21:35,936 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:21:36,643 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:21:36,643 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:21:36,643 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:21:36,643 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:21:37,477 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:21:37,477 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:21:37,512 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-11 15:21:37,512 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-11 15:21:37,630 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:21:37,630 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:21:37,754 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:21:37,754 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:21:38,550 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:21:38,550 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:21:38,551 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:21:38,551 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:21:38,785 - INFO -test_login_excel_ddt_004 -74 - Some testcases are FAILED
+2026-06-11 15:21:38,785 - INFO -test_login_excel_ddt_004 -74 - Some testcases are FAILED
+2026-06-11 15:21:39,050 - INFO -test_login_excel_ddt_004 -26 - Testcase test_login_excel_ddt_004 started
+2026-06-11 15:21:39,050 - INFO -test_login_excel_ddt_004 -26 - Testcase test_login_excel_ddt_004 started
+2026-06-11 15:21:39,050 - INFO -test_login_excel_ddt_004 -28 - Reading data from excel
+2026-06-11 15:21:39,050 - INFO -test_login_excel_ddt_004 -28 - Reading data from excel
+2026-06-11 15:21:39,061 - INFO -test_login_excel_ddt_004 -30 - Number of total rows 5
+2026-06-11 15:21:39,061 - INFO -test_login_excel_ddt_004 -30 - Number of total rows 5
+2026-06-11 15:21:44,683 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:21:44,683 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:21:44,728 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-11 15:21:44,728 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-11 15:21:44,840 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:21:44,840 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:21:44,961 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:21:44,961 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:21:45,752 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:21:45,752 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:21:45,753 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:21:45,753 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:21:46,662 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:21:46,662 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:21:46,719 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-11 15:21:46,719 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-11 15:21:46,830 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:21:46,830 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:21:46,958 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:21:46,958 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:21:48,127 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:21:48,127 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:21:48,127 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:21:48,127 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:21:48,964 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:21:48,964 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:21:49,019 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-11 15:21:49,019 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-11 15:21:49,123 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:21:49,123 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:21:49,225 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:21:49,225 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:21:49,954 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:21:49,954 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:21:49,955 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:21:49,955 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:21:51,406 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:21:51,406 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:21:51,457 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-11 15:21:51,457 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-11 15:21:51,573 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:21:51,573 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:21:51,686 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:21:51,686 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:21:52,389 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:21:52,389 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:21:52,390 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:21:52,390 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:21:52,605 - INFO -test_login_excel_ddt_004 -74 - Some testcases are FAILED
+2026-06-11 15:21:52,605 - INFO -test_login_excel_ddt_004 -74 - Some testcases are FAILED
+2026-06-11 15:21:56,859 - WARNING -_process_logs -151 - The chromedriver version (148.0.7778.178) detected in PATH at C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\Scripts\chromedriver.exe might not be compatible with the detected chrome version (149.0.7827.54); currently, chromedriver 149.0.7827.55 is recommended for chrome 149.*, so it is advised to delete the driver in PATH and retry
+2026-06-11 15:21:56,859 - WARNING -_process_logs -151 - The chromedriver version (148.0.7778.178) detected in PATH at C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\Scripts\chromedriver.exe might not be compatible with the detected chrome version (149.0.7827.54); currently, chromedriver 149.0.7827.55 is recommended for chrome 149.*, so it is advised to delete the driver in PATH and retry
+2026-06-11 15:21:58,771 - INFO -test_verify_credkart_url_001 -158 - Testcase test_verify_credkart_url_001 is started
+2026-06-11 15:21:58,771 - INFO -test_verify_credkart_url_001 -158 - Testcase test_verify_credkart_url_001 is started
+2026-06-11 15:22:01,841 - INFO -test_verify_credkart_url_001 -160 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:22:01,841 - INFO -test_verify_credkart_url_001 -160 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:22:01,841 - INFO -test_verify_credkart_url_001 -161 - Checking driver title
+2026-06-11 15:22:01,841 - INFO -test_verify_credkart_url_001 -161 - Checking driver title
+2026-06-11 15:22:01,852 - INFO -test_verify_credkart_url_001 -163 - Testcase test_verify_credkart_url_001 is PASSED
+2026-06-11 15:22:01,852 - INFO -test_verify_credkart_url_001 -163 - Testcase test_verify_credkart_url_001 is PASSED
+2026-06-11 15:22:01,852 - INFO -test_verify_credkart_url_001 -164 - Taking screenshot
+2026-06-11 15:22:01,852 - INFO -test_verify_credkart_url_001 -164 - Taking screenshot
+2026-06-11 15:22:02,378 - INFO -test_verify_credkart_url_001 -171 - Testcase test_verify_credkart_url_001 is completed.
+2026-06-11 15:22:02,378 - INFO -test_verify_credkart_url_001 -171 - Testcase test_verify_credkart_url_001 is completed.
+2026-06-11 15:22:02,382 - INFO -test_credkart_login_002 -179 - Testcase test_credkart_login_002 is STARTED
+2026-06-11 15:22:02,382 - INFO -test_credkart_login_002 -179 - Testcase test_credkart_login_002 is STARTED
+2026-06-11 15:22:09,454 - INFO -test_credkart_login_002 -181 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:22:09,454 - INFO -test_credkart_login_002 -181 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:22:09,454 - INFO -test_credkart_login_002 -188 - Entering email Credencetest@test.com
+2026-06-11 15:22:09,454 - INFO -test_credkart_login_002 -188 - Entering email Credencetest@test.com
+2026-06-11 15:22:09,712 - INFO -test_credkart_login_002 -191 - Entering password
+2026-06-11 15:22:09,712 - INFO -test_credkart_login_002 -191 - Entering password
+2026-06-11 15:22:09,821 - INFO -test_credkart_login_002 -194 - Clicking on Login button
+2026-06-11 15:22:09,821 - INFO -test_credkart_login_002 -194 - Clicking on Login button
+2026-06-11 15:22:10,387 - INFO -test_credkart_login_002 -197 - Checking login info
+2026-06-11 15:22:10,387 - INFO -test_credkart_login_002 -197 - Checking login info
+2026-06-11 15:22:10,579 - INFO -test_credkart_login_002 -179 - Testcase test_credkart_login_002 is STARTED
+2026-06-11 15:22:10,579 - INFO -test_credkart_login_002 -179 - Testcase test_credkart_login_002 is STARTED
+2026-06-11 15:22:11,273 - INFO -test_credkart_login_002 -181 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:22:11,273 - INFO -test_credkart_login_002 -181 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:22:11,274 - INFO -test_credkart_login_002 -188 - Entering email Credencetest@test.com
+2026-06-11 15:22:11,274 - INFO -test_credkart_login_002 -188 - Entering email Credencetest@test.com
+2026-06-11 15:22:11,397 - INFO -test_credkart_login_002 -191 - Entering password
+2026-06-11 15:22:11,397 - INFO -test_credkart_login_002 -191 - Entering password
+2026-06-11 15:22:11,530 - INFO -test_credkart_login_002 -194 - Clicking on Login button
+2026-06-11 15:22:11,530 - INFO -test_credkart_login_002 -194 - Clicking on Login button
+2026-06-11 15:22:12,021 - INFO -test_credkart_login_002 -197 - Checking login info
+2026-06-11 15:22:12,021 - INFO -test_credkart_login_002 -197 - Checking login info
+2026-06-11 15:22:12,078 - INFO -test_Credekart_registration_003 -216 - Testcase test_Credekart_registration_003 is STARTED
+2026-06-11 15:22:12,078 - INFO -test_Credekart_registration_003 -216 - Testcase test_Credekart_registration_003 is STARTED
+2026-06-11 15:22:12,506 - INFO -test_Credekart_registration_003 -218 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:22:12,506 - INFO -test_Credekart_registration_003 -218 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:22:12,512 - INFO -test_Credekart_registration_003 -221 - Entering fake username qruiz and mail data armstrongmelissa@example.com
+2026-06-11 15:22:12,512 - INFO -test_Credekart_registration_003 -221 - Entering fake username qruiz and mail data armstrongmelissa@example.com
+2026-06-11 15:22:12,512 - INFO -test_Credekart_registration_003 -226 - Entering fake username qruiz
+2026-06-11 15:22:12,512 - INFO -test_Credekart_registration_003 -226 - Entering fake username qruiz
+2026-06-11 15:22:17,671 - INFO -test_Credekart_registration_003 -216 - Testcase test_Credekart_registration_003 is STARTED
+2026-06-11 15:22:17,671 - INFO -test_Credekart_registration_003 -216 - Testcase test_Credekart_registration_003 is STARTED
+2026-06-11 15:22:18,112 - INFO -test_Credekart_registration_003 -218 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:22:18,112 - INFO -test_Credekart_registration_003 -218 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:22:18,124 - INFO -test_Credekart_registration_003 -221 - Entering fake username georgelinda and mail data kreed@example.org
+2026-06-11 15:22:18,124 - INFO -test_Credekart_registration_003 -221 - Entering fake username georgelinda and mail data kreed@example.org
+2026-06-11 15:22:18,124 - INFO -test_Credekart_registration_003 -226 - Entering fake username georgelinda
+2026-06-11 15:22:18,124 - INFO -test_Credekart_registration_003 -226 - Entering fake username georgelinda
+2026-06-11 15:35:40,966 - WARNING -_process_logs -151 - The chromedriver version (148.0.7778.178) detected in PATH at C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\Scripts\chromedriver.exe might not be compatible with the detected chrome version (149.0.7827.54); currently, chromedriver 149.0.7827.55 is recommended for chrome 149.*, so it is advised to delete the driver in PATH and retry
+2026-06-11 15:35:40,966 - WARNING -_process_logs -151 - The chromedriver version (148.0.7778.178) detected in PATH at C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\Scripts\chromedriver.exe might not be compatible with the detected chrome version (149.0.7827.54); currently, chromedriver 149.0.7827.55 is recommended for chrome 149.*, so it is advised to delete the driver in PATH and retry
+2026-06-11 15:35:46,569 - INFO -test_login_excel_ddt_004 -26 - Testcase test_login_excel_ddt_004 started
+2026-06-11 15:35:46,569 - INFO -test_login_excel_ddt_004 -26 - Testcase test_login_excel_ddt_004 started
+2026-06-11 15:35:46,569 - INFO -test_login_excel_ddt_004 -28 - Reading data from excel
+2026-06-11 15:35:46,569 - INFO -test_login_excel_ddt_004 -28 - Reading data from excel
+2026-06-11 15:35:46,915 - INFO -test_login_excel_ddt_004 -30 - Number of total rows 5
+2026-06-11 15:35:46,915 - INFO -test_login_excel_ddt_004 -30 - Number of total rows 5
+2026-06-11 15:35:49,464 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:35:49,464 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:35:49,575 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-11 15:35:49,575 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-11 15:35:51,059 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:35:51,059 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:35:51,185 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:35:51,185 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:35:52,119 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:35:52,119 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:35:52,119 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:35:52,119 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:35:53,051 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:35:53,051 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:35:53,091 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-11 15:35:53,091 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-11 15:35:53,205 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:35:53,205 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:35:53,315 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:35:53,315 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:35:54,051 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:35:54,051 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:35:54,051 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:35:54,051 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:35:55,024 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:35:55,024 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:35:55,057 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-11 15:35:55,057 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-11 15:35:55,162 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:35:55,162 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:35:55,276 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:35:55,276 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:35:56,012 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:35:56,012 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:35:56,013 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:35:56,013 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:35:56,847 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:35:56,847 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:35:56,877 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-11 15:35:56,877 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-11 15:35:57,004 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:35:57,004 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:35:57,135 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:35:57,135 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:35:57,846 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:35:57,846 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:35:57,846 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:35:57,846 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:35:58,041 - INFO -test_login_excel_ddt_004 -74 - Some testcases are FAILED
+2026-06-11 15:35:58,041 - INFO -test_login_excel_ddt_004 -74 - Some testcases are FAILED
+2026-06-11 15:35:58,344 - INFO -test_login_excel_ddt_004 -26 - Testcase test_login_excel_ddt_004 started
+2026-06-11 15:35:58,344 - INFO -test_login_excel_ddt_004 -26 - Testcase test_login_excel_ddt_004 started
+2026-06-11 15:35:58,344 - INFO -test_login_excel_ddt_004 -28 - Reading data from excel
+2026-06-11 15:35:58,344 - INFO -test_login_excel_ddt_004 -28 - Reading data from excel
+2026-06-11 15:35:58,350 - INFO -test_login_excel_ddt_004 -30 - Number of total rows 5
+2026-06-11 15:35:58,350 - INFO -test_login_excel_ddt_004 -30 - Number of total rows 5
+2026-06-11 15:35:59,957 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:35:59,957 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:35:59,988 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-11 15:35:59,988 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-11 15:36:00,197 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:36:00,197 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:36:00,316 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:36:00,316 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:36:01,176 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:36:01,176 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:36:01,177 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:36:01,177 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:36:02,006 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:36:02,006 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:36:02,063 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-11 15:36:02,063 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-11 15:36:02,250 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:36:02,250 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:36:02,429 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:36:02,429 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:36:04,315 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:36:04,315 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:36:04,315 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:36:04,315 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:36:05,151 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:36:05,151 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:36:05,186 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-11 15:36:05,186 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-11 15:36:05,296 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:36:05,296 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:36:05,408 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:36:05,408 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:36:06,145 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:36:06,145 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:36:06,146 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:36:06,146 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:36:06,990 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:36:06,990 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:36:07,021 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-11 15:36:07,021 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-11 15:36:07,136 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:36:07,136 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:36:07,255 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:36:07,255 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:36:07,991 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:36:07,991 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:36:07,992 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:36:07,992 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:36:08,204 - INFO -test_login_excel_ddt_004 -74 - Some testcases are FAILED
+2026-06-11 15:36:08,204 - INFO -test_login_excel_ddt_004 -74 - Some testcases are FAILED
+2026-06-11 15:36:12,381 - WARNING -_process_logs -151 - The chromedriver version (148.0.7778.178) detected in PATH at C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\Scripts\chromedriver.exe might not be compatible with the detected chrome version (149.0.7827.54); currently, chromedriver 149.0.7827.55 is recommended for chrome 149.*, so it is advised to delete the driver in PATH and retry
+2026-06-11 15:36:12,381 - WARNING -_process_logs -151 - The chromedriver version (148.0.7778.178) detected in PATH at C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\Scripts\chromedriver.exe might not be compatible with the detected chrome version (149.0.7827.54); currently, chromedriver 149.0.7827.55 is recommended for chrome 149.*, so it is advised to delete the driver in PATH and retry
+2026-06-11 15:36:15,048 - INFO -test_verify_credkart_url_001 -158 - Testcase test_verify_credkart_url_001 is started
+2026-06-11 15:36:15,048 - INFO -test_verify_credkart_url_001 -158 - Testcase test_verify_credkart_url_001 is started
+2026-06-11 15:36:18,524 - INFO -test_verify_credkart_url_001 -160 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:36:18,524 - INFO -test_verify_credkart_url_001 -160 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:36:18,524 - INFO -test_verify_credkart_url_001 -161 - Checking driver title
+2026-06-11 15:36:18,524 - INFO -test_verify_credkart_url_001 -161 - Checking driver title
+2026-06-11 15:36:18,560 - INFO -test_verify_credkart_url_001 -163 - Testcase test_verify_credkart_url_001 is PASSED
+2026-06-11 15:36:18,560 - INFO -test_verify_credkart_url_001 -163 - Testcase test_verify_credkart_url_001 is PASSED
+2026-06-11 15:36:18,561 - INFO -test_verify_credkart_url_001 -164 - Taking screenshot
+2026-06-11 15:36:18,561 - INFO -test_verify_credkart_url_001 -164 - Taking screenshot
+2026-06-11 15:36:19,363 - INFO -test_verify_credkart_url_001 -171 - Testcase test_verify_credkart_url_001 is completed.
+2026-06-11 15:36:19,363 - INFO -test_verify_credkart_url_001 -171 - Testcase test_verify_credkart_url_001 is completed.
+2026-06-11 15:36:19,367 - INFO -test_credkart_login_002 -179 - Testcase test_credkart_login_002 is STARTED
+2026-06-11 15:36:19,367 - INFO -test_credkart_login_002 -179 - Testcase test_credkart_login_002 is STARTED
+2026-06-11 15:36:19,834 - INFO -test_credkart_login_002 -181 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:36:19,834 - INFO -test_credkart_login_002 -181 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:36:19,835 - INFO -test_credkart_login_002 -188 - Entering email Credencetest@test.com
+2026-06-11 15:36:19,835 - INFO -test_credkart_login_002 -188 - Entering email Credencetest@test.com
+2026-06-11 15:36:20,036 - INFO -test_credkart_login_002 -191 - Entering password
+2026-06-11 15:36:20,036 - INFO -test_credkart_login_002 -191 - Entering password
+2026-06-11 15:36:20,164 - INFO -test_credkart_login_002 -194 - Clicking on Login button
+2026-06-11 15:36:20,164 - INFO -test_credkart_login_002 -194 - Clicking on Login button
+2026-06-11 15:36:20,686 - INFO -test_credkart_login_002 -197 - Checking login info
+2026-06-11 15:36:20,686 - INFO -test_credkart_login_002 -197 - Checking login info
+2026-06-11 15:36:20,756 - INFO -test_credkart_login_002 -179 - Testcase test_credkart_login_002 is STARTED
+2026-06-11 15:36:20,756 - INFO -test_credkart_login_002 -179 - Testcase test_credkart_login_002 is STARTED
+2026-06-11 15:36:21,184 - INFO -test_credkart_login_002 -181 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:36:21,184 - INFO -test_credkart_login_002 -181 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:36:21,184 - INFO -test_credkart_login_002 -188 - Entering email Credencetest@test.com
+2026-06-11 15:36:21,184 - INFO -test_credkart_login_002 -188 - Entering email Credencetest@test.com
+2026-06-11 15:36:21,319 - INFO -test_credkart_login_002 -191 - Entering password
+2026-06-11 15:36:21,319 - INFO -test_credkart_login_002 -191 - Entering password
+2026-06-11 15:36:21,430 - INFO -test_credkart_login_002 -194 - Clicking on Login button
+2026-06-11 15:36:21,430 - INFO -test_credkart_login_002 -194 - Clicking on Login button
+2026-06-11 15:36:21,916 - INFO -test_credkart_login_002 -197 - Checking login info
+2026-06-11 15:36:21,916 - INFO -test_credkart_login_002 -197 - Checking login info
+2026-06-11 15:36:21,944 - INFO -test_Credekart_registration_003 -216 - Testcase test_Credekart_registration_003 is STARTED
+2026-06-11 15:36:21,944 - INFO -test_Credekart_registration_003 -216 - Testcase test_Credekart_registration_003 is STARTED
+2026-06-11 15:36:22,425 - INFO -test_Credekart_registration_003 -218 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:36:22,425 - INFO -test_Credekart_registration_003 -218 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:36:22,464 - INFO -test_Credekart_registration_003 -221 - Entering fake username erinmiller and mail data cardenasbrenda@example.net
+2026-06-11 15:36:22,464 - INFO -test_Credekart_registration_003 -221 - Entering fake username erinmiller and mail data cardenasbrenda@example.net
+2026-06-11 15:36:22,465 - INFO -test_Credekart_registration_003 -226 - Entering fake username erinmiller
+2026-06-11 15:36:22,465 - INFO -test_Credekart_registration_003 -226 - Entering fake username erinmiller
+2026-06-11 15:36:27,781 - INFO -test_Credekart_registration_003 -216 - Testcase test_Credekart_registration_003 is STARTED
+2026-06-11 15:36:27,781 - INFO -test_Credekart_registration_003 -216 - Testcase test_Credekart_registration_003 is STARTED
+2026-06-11 15:36:28,199 - INFO -test_Credekart_registration_003 -218 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:36:28,199 - INFO -test_Credekart_registration_003 -218 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:36:28,207 - INFO -test_Credekart_registration_003 -221 - Entering fake username patrickmcgrath and mail data travisgillespie@example.com
+2026-06-11 15:36:28,207 - INFO -test_Credekart_registration_003 -221 - Entering fake username patrickmcgrath and mail data travisgillespie@example.com
+2026-06-11 15:36:28,207 - INFO -test_Credekart_registration_003 -226 - Entering fake username patrickmcgrath
+2026-06-11 15:36:28,207 - INFO -test_Credekart_registration_003 -226 - Entering fake username patrickmcgrath
+2026-06-11 15:37:25,334 - WARNING -_process_logs -151 - The chromedriver version (148.0.7778.178) detected in PATH at C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\Scripts\chromedriver.exe might not be compatible with the detected chrome version (149.0.7827.54); currently, chromedriver 149.0.7827.55 is recommended for chrome 149.*, so it is advised to delete the driver in PATH and retry
+2026-06-11 15:37:25,334 - WARNING -_process_logs -151 - The chromedriver version (148.0.7778.178) detected in PATH at C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\Scripts\chromedriver.exe might not be compatible with the detected chrome version (149.0.7827.54); currently, chromedriver 149.0.7827.55 is recommended for chrome 149.*, so it is advised to delete the driver in PATH and retry
+2026-06-11 15:37:26,809 - INFO -test_login_excel_ddt_004 -26 - Testcase test_login_excel_ddt_004 started
+2026-06-11 15:37:26,809 - INFO -test_login_excel_ddt_004 -26 - Testcase test_login_excel_ddt_004 started
+2026-06-11 15:37:26,809 - INFO -test_login_excel_ddt_004 -28 - Reading data from excel
+2026-06-11 15:37:26,809 - INFO -test_login_excel_ddt_004 -28 - Reading data from excel
+2026-06-11 15:37:26,823 - INFO -test_login_excel_ddt_004 -30 - Number of total rows 5
+2026-06-11 15:37:26,823 - INFO -test_login_excel_ddt_004 -30 - Number of total rows 5
+2026-06-11 15:37:30,043 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:37:30,043 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:37:30,103 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-11 15:37:30,103 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-11 15:37:30,229 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:37:30,229 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:37:30,398 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:37:30,398 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:37:31,215 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:37:31,215 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:37:31,216 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:37:31,216 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:37:32,584 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:37:32,584 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:37:32,626 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-11 15:37:32,626 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-11 15:37:32,737 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:37:32,737 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:37:32,865 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:37:32,865 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:37:33,568 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:37:33,568 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:37:33,568 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:37:33,568 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:37:34,407 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:37:34,407 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:37:34,464 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-11 15:37:34,464 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-11 15:37:34,610 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:37:34,610 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:37:34,721 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:37:34,721 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:37:35,447 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:37:35,447 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:37:35,447 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:37:35,447 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:37:36,301 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:37:36,301 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:37:36,333 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-11 15:37:36,333 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-11 15:37:36,439 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:37:36,439 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:37:36,549 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:37:36,549 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:37:37,252 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:37:37,252 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:37:37,252 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:37:37,252 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:37:37,480 - INFO -test_login_excel_ddt_004 -74 - Some testcases are FAILED
+2026-06-11 15:37:37,480 - INFO -test_login_excel_ddt_004 -74 - Some testcases are FAILED
+2026-06-11 15:37:37,760 - INFO -test_login_excel_ddt_004 -26 - Testcase test_login_excel_ddt_004 started
+2026-06-11 15:37:37,760 - INFO -test_login_excel_ddt_004 -26 - Testcase test_login_excel_ddt_004 started
+2026-06-11 15:37:37,760 - INFO -test_login_excel_ddt_004 -28 - Reading data from excel
+2026-06-11 15:37:37,760 - INFO -test_login_excel_ddt_004 -28 - Reading data from excel
+2026-06-11 15:37:37,770 - INFO -test_login_excel_ddt_004 -30 - Number of total rows 5
+2026-06-11 15:37:37,770 - INFO -test_login_excel_ddt_004 -30 - Number of total rows 5
+2026-06-11 15:37:38,406 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:37:38,406 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:37:38,452 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-11 15:37:38,452 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-11 15:37:38,572 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:37:38,572 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:37:38,681 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:37:38,681 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:37:39,394 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:37:39,394 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:37:39,394 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:37:39,394 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:37:40,253 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:37:40,253 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:37:40,287 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-11 15:37:40,287 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-11 15:37:40,399 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:37:40,399 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:37:40,519 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:37:40,519 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:37:41,622 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:37:41,622 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:37:41,623 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:37:41,623 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:37:42,637 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:37:42,637 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:37:42,686 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-11 15:37:42,686 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-11 15:37:42,795 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:37:42,795 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:37:42,929 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:37:42,929 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:37:43,638 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:37:43,638 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:37:43,638 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:37:43,638 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:37:44,498 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:37:44,498 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:37:44,551 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-11 15:37:44,551 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-11 15:37:44,671 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:37:44,671 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:37:44,791 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:37:44,791 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:37:45,526 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:37:45,526 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:37:45,527 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:37:45,527 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:37:45,759 - INFO -test_login_excel_ddt_004 -74 - Some testcases are FAILED
+2026-06-11 15:37:45,759 - INFO -test_login_excel_ddt_004 -74 - Some testcases are FAILED
+2026-06-11 15:37:49,459 - WARNING -_process_logs -151 - The chromedriver version (148.0.7778.178) detected in PATH at C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\Scripts\chromedriver.exe might not be compatible with the detected chrome version (149.0.7827.54); currently, chromedriver 149.0.7827.55 is recommended for chrome 149.*, so it is advised to delete the driver in PATH and retry
+2026-06-11 15:37:49,459 - WARNING -_process_logs -151 - The chromedriver version (148.0.7778.178) detected in PATH at C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\Scripts\chromedriver.exe might not be compatible with the detected chrome version (149.0.7827.54); currently, chromedriver 149.0.7827.55 is recommended for chrome 149.*, so it is advised to delete the driver in PATH and retry
+2026-06-11 15:37:50,970 - INFO -test_verify_credkart_url_001 -158 - Testcase test_verify_credkart_url_001 is started
+2026-06-11 15:37:50,970 - INFO -test_verify_credkart_url_001 -158 - Testcase test_verify_credkart_url_001 is started
+2026-06-11 15:37:53,749 - INFO -test_verify_credkart_url_001 -160 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:37:53,749 - INFO -test_verify_credkart_url_001 -160 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:37:53,749 - INFO -test_verify_credkart_url_001 -161 - Checking driver title
+2026-06-11 15:37:53,749 - INFO -test_verify_credkart_url_001 -161 - Checking driver title
+2026-06-11 15:37:53,758 - INFO -test_verify_credkart_url_001 -163 - Testcase test_verify_credkart_url_001 is PASSED
+2026-06-11 15:37:53,758 - INFO -test_verify_credkart_url_001 -163 - Testcase test_verify_credkart_url_001 is PASSED
+2026-06-11 15:37:53,758 - INFO -test_verify_credkart_url_001 -164 - Taking screenshot
+2026-06-11 15:37:53,758 - INFO -test_verify_credkart_url_001 -164 - Taking screenshot
+2026-06-11 15:37:54,618 - INFO -test_verify_credkart_url_001 -171 - Testcase test_verify_credkart_url_001 is completed.
+2026-06-11 15:37:54,618 - INFO -test_verify_credkart_url_001 -171 - Testcase test_verify_credkart_url_001 is completed.
+2026-06-11 15:37:54,621 - INFO -test_credkart_login_002 -179 - Testcase test_credkart_login_002 is STARTED
+2026-06-11 15:37:54,621 - INFO -test_credkart_login_002 -179 - Testcase test_credkart_login_002 is STARTED
+2026-06-11 15:37:55,602 - INFO -test_credkart_login_002 -181 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:37:55,602 - INFO -test_credkart_login_002 -181 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:37:55,603 - INFO -test_credkart_login_002 -188 - Entering email Credencetest@test.com
+2026-06-11 15:37:55,603 - INFO -test_credkart_login_002 -188 - Entering email Credencetest@test.com
+2026-06-11 15:37:55,753 - INFO -test_credkart_login_002 -191 - Entering password
+2026-06-11 15:37:55,753 - INFO -test_credkart_login_002 -191 - Entering password
+2026-06-11 15:37:55,868 - INFO -test_credkart_login_002 -194 - Clicking on Login button
+2026-06-11 15:37:55,868 - INFO -test_credkart_login_002 -194 - Clicking on Login button
+2026-06-11 15:37:56,434 - INFO -test_credkart_login_002 -197 - Checking login info
+2026-06-11 15:37:56,434 - INFO -test_credkart_login_002 -197 - Checking login info
+2026-06-11 15:37:56,448 - INFO -test_credkart_login_002 -179 - Testcase test_credkart_login_002 is STARTED
+2026-06-11 15:37:56,448 - INFO -test_credkart_login_002 -179 - Testcase test_credkart_login_002 is STARTED
+2026-06-11 15:37:56,871 - INFO -test_credkart_login_002 -181 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:37:56,871 - INFO -test_credkart_login_002 -181 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:37:56,872 - INFO -test_credkart_login_002 -188 - Entering email Credencetest@test.com
+2026-06-11 15:37:56,872 - INFO -test_credkart_login_002 -188 - Entering email Credencetest@test.com
+2026-06-11 15:37:56,989 - INFO -test_credkart_login_002 -191 - Entering password
+2026-06-11 15:37:56,989 - INFO -test_credkart_login_002 -191 - Entering password
+2026-06-11 15:37:57,096 - INFO -test_credkart_login_002 -194 - Clicking on Login button
+2026-06-11 15:37:57,096 - INFO -test_credkart_login_002 -194 - Clicking on Login button
+2026-06-11 15:37:57,602 - INFO -test_credkart_login_002 -197 - Checking login info
+2026-06-11 15:37:57,602 - INFO -test_credkart_login_002 -197 - Checking login info
+2026-06-11 15:37:57,635 - INFO -test_Credekart_registration_003 -216 - Testcase test_Credekart_registration_003 is STARTED
+2026-06-11 15:37:57,635 - INFO -test_Credekart_registration_003 -216 - Testcase test_Credekart_registration_003 is STARTED
+2026-06-11 15:37:58,059 - INFO -test_Credekart_registration_003 -218 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:37:58,059 - INFO -test_Credekart_registration_003 -218 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:37:58,069 - INFO -test_Credekart_registration_003 -221 - Entering fake username xduke and mail data marytaylor@example.org
+2026-06-11 15:37:58,069 - INFO -test_Credekart_registration_003 -221 - Entering fake username xduke and mail data marytaylor@example.org
+2026-06-11 15:37:58,069 - INFO -test_Credekart_registration_003 -226 - Entering fake username xduke
+2026-06-11 15:37:58,069 - INFO -test_Credekart_registration_003 -226 - Entering fake username xduke
+2026-06-11 15:38:03,232 - INFO -test_Credekart_registration_003 -216 - Testcase test_Credekart_registration_003 is STARTED
+2026-06-11 15:38:03,232 - INFO -test_Credekart_registration_003 -216 - Testcase test_Credekart_registration_003 is STARTED
+2026-06-11 15:38:03,634 - INFO -test_Credekart_registration_003 -218 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:38:03,634 - INFO -test_Credekart_registration_003 -218 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:38:03,647 - INFO -test_Credekart_registration_003 -221 - Entering fake username qanderson and mail data jeremyfischer@example.org
+2026-06-11 15:38:03,647 - INFO -test_Credekart_registration_003 -221 - Entering fake username qanderson and mail data jeremyfischer@example.org
+2026-06-11 15:38:03,647 - INFO -test_Credekart_registration_003 -226 - Entering fake username qanderson
+2026-06-11 15:38:03,647 - INFO -test_Credekart_registration_003 -226 - Entering fake username qanderson
+2026-06-11 15:43:33,261 - WARNING -_process_logs -151 - The chromedriver version (148.0.7778.178) detected in PATH at C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\Scripts\chromedriver.exe might not be compatible with the detected chrome version (149.0.7827.54); currently, chromedriver 149.0.7827.55 is recommended for chrome 149.*, so it is advised to delete the driver in PATH and retry
+2026-06-11 15:43:33,261 - WARNING -_process_logs -151 - The chromedriver version (148.0.7778.178) detected in PATH at C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\Scripts\chromedriver.exe might not be compatible with the detected chrome version (149.0.7827.54); currently, chromedriver 149.0.7827.55 is recommended for chrome 149.*, so it is advised to delete the driver in PATH and retry
+2026-06-11 15:43:34,676 - INFO -test_login_excel_ddt_004 -26 - Testcase test_login_excel_ddt_004 started
+2026-06-11 15:43:34,676 - INFO -test_login_excel_ddt_004 -26 - Testcase test_login_excel_ddt_004 started
+2026-06-11 15:43:34,676 - INFO -test_login_excel_ddt_004 -28 - Reading data from excel
+2026-06-11 15:43:34,676 - INFO -test_login_excel_ddt_004 -28 - Reading data from excel
+2026-06-11 15:43:34,692 - INFO -test_login_excel_ddt_004 -30 - Number of total rows 5
+2026-06-11 15:43:34,692 - INFO -test_login_excel_ddt_004 -30 - Number of total rows 5
+2026-06-11 15:43:39,788 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:43:39,788 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:43:39,826 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-11 15:43:39,826 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-11 15:43:40,753 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:43:40,753 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:43:40,927 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:43:40,927 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:43:41,895 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:43:41,895 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:43:41,896 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:43:41,896 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:43:42,633 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:43:42,633 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:43:42,683 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-11 15:43:42,683 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-11 15:43:42,814 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:43:42,814 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:43:42,934 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:43:42,934 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:43:43,434 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:43:43,434 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:43:43,435 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:43:43,435 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:43:44,087 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:43:44,087 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:43:44,145 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-11 15:43:44,145 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-11 15:43:44,259 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:43:44,259 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:43:44,364 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:43:44,364 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:43:44,883 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:43:44,883 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:43:44,884 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:43:44,884 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:43:45,511 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:43:45,511 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:43:45,550 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-11 15:43:45,550 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-11 15:43:45,661 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:43:45,661 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:43:45,799 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:43:45,799 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:43:46,283 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:43:46,283 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:43:46,284 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:43:46,284 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:43:46,508 - INFO -test_login_excel_ddt_004 -74 - Some testcases are FAILED
+2026-06-11 15:43:46,508 - INFO -test_login_excel_ddt_004 -74 - Some testcases are FAILED
+2026-06-11 15:43:46,756 - INFO -test_login_excel_ddt_004 -26 - Testcase test_login_excel_ddt_004 started
+2026-06-11 15:43:46,756 - INFO -test_login_excel_ddt_004 -26 - Testcase test_login_excel_ddt_004 started
+2026-06-11 15:43:46,756 - INFO -test_login_excel_ddt_004 -28 - Reading data from excel
+2026-06-11 15:43:46,756 - INFO -test_login_excel_ddt_004 -28 - Reading data from excel
+2026-06-11 15:43:46,774 - INFO -test_login_excel_ddt_004 -30 - Number of total rows 5
+2026-06-11 15:43:46,774 - INFO -test_login_excel_ddt_004 -30 - Number of total rows 5
+2026-06-11 15:43:47,192 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:43:47,192 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:43:47,250 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-11 15:43:47,250 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-11 15:43:47,376 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:43:47,376 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:43:47,482 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:43:47,482 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:43:47,969 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:43:47,969 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:43:47,970 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:43:47,970 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:43:48,575 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:43:48,575 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:43:48,615 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-11 15:43:48,615 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-11 15:43:48,728 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:43:48,728 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:43:48,846 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:43:48,846 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:43:49,343 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:43:49,343 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:43:49,344 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:43:49,344 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:43:50,420 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:43:50,420 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:43:50,472 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-11 15:43:50,472 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-11 15:43:50,602 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:43:50,602 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:43:50,718 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:43:50,718 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:43:51,198 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:43:51,198 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:43:51,199 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:43:51,199 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:43:51,886 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:43:51,886 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:43:51,931 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-11 15:43:51,931 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-11 15:43:52,043 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:43:52,043 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:43:52,159 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:43:52,159 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:43:52,651 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:43:52,651 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:43:52,652 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:43:52,652 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:43:52,914 - INFO -test_login_excel_ddt_004 -74 - Some testcases are FAILED
+2026-06-11 15:43:52,914 - INFO -test_login_excel_ddt_004 -74 - Some testcases are FAILED
+2026-06-11 15:43:56,516 - WARNING -_process_logs -151 - The chromedriver version (148.0.7778.178) detected in PATH at C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\Scripts\chromedriver.exe might not be compatible with the detected chrome version (149.0.7827.54); currently, chromedriver 149.0.7827.55 is recommended for chrome 149.*, so it is advised to delete the driver in PATH and retry
+2026-06-11 15:43:56,516 - WARNING -_process_logs -151 - The chromedriver version (148.0.7778.178) detected in PATH at C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\Scripts\chromedriver.exe might not be compatible with the detected chrome version (149.0.7827.54); currently, chromedriver 149.0.7827.55 is recommended for chrome 149.*, so it is advised to delete the driver in PATH and retry
+2026-06-11 15:43:57,830 - INFO -test_verify_credkart_url_001 -158 - Testcase test_verify_credkart_url_001 is started
+2026-06-11 15:43:57,830 - INFO -test_verify_credkart_url_001 -158 - Testcase test_verify_credkart_url_001 is started
+2026-06-11 15:44:01,373 - INFO -test_verify_credkart_url_001 -160 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:44:01,373 - INFO -test_verify_credkart_url_001 -160 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:44:01,374 - INFO -test_verify_credkart_url_001 -161 - Checking driver title
+2026-06-11 15:44:01,374 - INFO -test_verify_credkart_url_001 -161 - Checking driver title
+2026-06-11 15:44:01,382 - INFO -test_verify_credkart_url_001 -163 - Testcase test_verify_credkart_url_001 is PASSED
+2026-06-11 15:44:01,382 - INFO -test_verify_credkart_url_001 -163 - Testcase test_verify_credkart_url_001 is PASSED
+2026-06-11 15:44:01,383 - INFO -test_verify_credkart_url_001 -164 - Taking screenshot
+2026-06-11 15:44:01,383 - INFO -test_verify_credkart_url_001 -164 - Taking screenshot
+2026-06-11 15:44:01,891 - INFO -test_verify_credkart_url_001 -171 - Testcase test_verify_credkart_url_001 is completed.
+2026-06-11 15:44:01,891 - INFO -test_verify_credkart_url_001 -171 - Testcase test_verify_credkart_url_001 is completed.
+2026-06-11 15:44:01,894 - INFO -test_credkart_login_002 -179 - Testcase test_credkart_login_002 is STARTED
+2026-06-11 15:44:01,894 - INFO -test_credkart_login_002 -179 - Testcase test_credkart_login_002 is STARTED
+2026-06-11 15:44:02,574 - INFO -test_credkart_login_002 -181 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:44:02,574 - INFO -test_credkart_login_002 -181 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:44:02,574 - INFO -test_credkart_login_002 -188 - Entering email Credencetest@test.com
+2026-06-11 15:44:02,574 - INFO -test_credkart_login_002 -188 - Entering email Credencetest@test.com
+2026-06-11 15:44:02,775 - INFO -test_credkart_login_002 -191 - Entering password
+2026-06-11 15:44:02,775 - INFO -test_credkart_login_002 -191 - Entering password
+2026-06-11 15:44:02,886 - INFO -test_credkart_login_002 -194 - Clicking on Login button
+2026-06-11 15:44:02,886 - INFO -test_credkart_login_002 -194 - Clicking on Login button
+2026-06-11 15:44:03,985 - INFO -test_credkart_login_002 -197 - Checking login info
+2026-06-11 15:44:03,985 - INFO -test_credkart_login_002 -197 - Checking login info
+2026-06-11 15:44:03,999 - INFO -test_credkart_login_002 -179 - Testcase test_credkart_login_002 is STARTED
+2026-06-11 15:44:03,999 - INFO -test_credkart_login_002 -179 - Testcase test_credkart_login_002 is STARTED
+2026-06-11 15:44:04,634 - INFO -test_credkart_login_002 -181 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:44:04,634 - INFO -test_credkart_login_002 -181 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:44:04,635 - INFO -test_credkart_login_002 -188 - Entering email Credencetest@test.com
+2026-06-11 15:44:04,635 - INFO -test_credkart_login_002 -188 - Entering email Credencetest@test.com
+2026-06-11 15:44:04,746 - INFO -test_credkart_login_002 -191 - Entering password
+2026-06-11 15:44:04,746 - INFO -test_credkart_login_002 -191 - Entering password
+2026-06-11 15:44:04,850 - INFO -test_credkart_login_002 -194 - Clicking on Login button
+2026-06-11 15:44:04,850 - INFO -test_credkart_login_002 -194 - Clicking on Login button
+2026-06-11 15:44:05,586 - INFO -test_credkart_login_002 -197 - Checking login info
+2026-06-11 15:44:05,586 - INFO -test_credkart_login_002 -197 - Checking login info
+2026-06-11 15:44:05,616 - INFO -test_Credekart_registration_003 -216 - Testcase test_Credekart_registration_003 is STARTED
+2026-06-11 15:44:05,616 - INFO -test_Credekart_registration_003 -216 - Testcase test_Credekart_registration_003 is STARTED
+2026-06-11 15:44:06,250 - INFO -test_Credekart_registration_003 -218 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:44:06,250 - INFO -test_Credekart_registration_003 -218 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:44:06,262 - INFO -test_Credekart_registration_003 -221 - Entering fake username deborahbarajas and mail data averytaylor@example.net
+2026-06-11 15:44:06,262 - INFO -test_Credekart_registration_003 -221 - Entering fake username deborahbarajas and mail data averytaylor@example.net
+2026-06-11 15:44:06,262 - INFO -test_Credekart_registration_003 -226 - Entering fake username deborahbarajas
+2026-06-11 15:44:06,262 - INFO -test_Credekart_registration_003 -226 - Entering fake username deborahbarajas
+2026-06-11 15:44:11,370 - INFO -test_Credekart_registration_003 -216 - Testcase test_Credekart_registration_003 is STARTED
+2026-06-11 15:44:11,370 - INFO -test_Credekart_registration_003 -216 - Testcase test_Credekart_registration_003 is STARTED
+2026-06-11 15:44:12,020 - INFO -test_Credekart_registration_003 -218 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:44:12,020 - INFO -test_Credekart_registration_003 -218 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:44:12,033 - INFO -test_Credekart_registration_003 -221 - Entering fake username billymatthews and mail data udavis@example.org
+2026-06-11 15:44:12,033 - INFO -test_Credekart_registration_003 -221 - Entering fake username billymatthews and mail data udavis@example.org
+2026-06-11 15:44:12,034 - INFO -test_Credekart_registration_003 -226 - Entering fake username billymatthews
+2026-06-11 15:44:12,034 - INFO -test_Credekart_registration_003 -226 - Entering fake username billymatthews
+2026-06-11 15:48:47,034 - WARNING -_process_logs -151 - The chromedriver version (148.0.7778.178) detected in PATH at C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\Scripts\chromedriver.exe might not be compatible with the detected chrome version (149.0.7827.54); currently, chromedriver 149.0.7827.55 is recommended for chrome 149.*, so it is advised to delete the driver in PATH and retry
+2026-06-11 15:48:47,034 - WARNING -_process_logs -151 - The chromedriver version (148.0.7778.178) detected in PATH at C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\Scripts\chromedriver.exe might not be compatible with the detected chrome version (149.0.7827.54); currently, chromedriver 149.0.7827.55 is recommended for chrome 149.*, so it is advised to delete the driver in PATH and retry
+2026-06-11 15:48:57,984 - INFO -test_login_excel_ddt_004 -26 - Testcase test_login_excel_ddt_004 started
+2026-06-11 15:48:57,984 - INFO -test_login_excel_ddt_004 -26 - Testcase test_login_excel_ddt_004 started
+2026-06-11 15:48:57,984 - INFO -test_login_excel_ddt_004 -28 - Reading data from excel
+2026-06-11 15:48:57,984 - INFO -test_login_excel_ddt_004 -28 - Reading data from excel
+2026-06-11 15:48:58,234 - INFO -test_login_excel_ddt_004 -30 - Number of total rows 5
+2026-06-11 15:48:58,234 - INFO -test_login_excel_ddt_004 -30 - Number of total rows 5
+2026-06-11 15:49:04,260 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:49:04,260 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:49:04,295 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-11 15:49:04,295 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-11 15:49:05,067 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:49:05,067 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:49:05,205 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:49:05,205 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:49:05,795 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:49:05,795 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:49:15,189 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:49:15,189 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:49:17,060 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:49:17,060 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:49:17,106 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-11 15:49:17,106 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-11 15:49:17,232 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:49:17,232 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:49:17,360 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:49:17,360 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:49:18,077 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:49:18,077 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:49:23,143 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:49:23,143 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:49:23,736 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:49:23,736 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:49:23,783 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-11 15:49:23,783 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-11 15:49:23,904 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:49:23,904 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:49:24,026 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:49:24,026 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:49:24,531 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:49:24,531 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:49:29,590 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:49:29,590 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:49:30,136 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:49:30,136 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:49:30,182 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-11 15:49:30,182 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-11 15:49:30,295 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:49:30,295 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:49:30,426 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:49:30,426 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:49:30,897 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:49:30,897 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:49:35,957 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:49:35,957 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:49:36,123 - INFO -test_login_excel_ddt_004 -74 - Some testcases are FAILED
+2026-06-11 15:49:36,123 - INFO -test_login_excel_ddt_004 -74 - Some testcases are FAILED
+2026-06-11 15:49:36,555 - INFO -test_login_excel_ddt_004 -26 - Testcase test_login_excel_ddt_004 started
+2026-06-11 15:49:36,555 - INFO -test_login_excel_ddt_004 -26 - Testcase test_login_excel_ddt_004 started
+2026-06-11 15:49:36,555 - INFO -test_login_excel_ddt_004 -28 - Reading data from excel
+2026-06-11 15:49:36,555 - INFO -test_login_excel_ddt_004 -28 - Reading data from excel
+2026-06-11 15:49:36,572 - INFO -test_login_excel_ddt_004 -30 - Number of total rows 5
+2026-06-11 15:49:36,572 - INFO -test_login_excel_ddt_004 -30 - Number of total rows 5
+2026-06-11 15:49:36,999 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:49:36,999 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:49:37,051 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-11 15:49:37,051 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-11 15:49:37,159 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:49:37,159 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:49:37,282 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:49:37,282 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:49:37,767 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:49:37,767 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:49:42,790 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:49:42,790 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:49:43,346 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:49:43,346 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:49:43,384 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-11 15:49:43,384 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-11 15:49:43,494 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:49:43,494 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:49:43,598 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:49:43,598 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:49:44,085 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:49:44,085 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:49:49,124 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:49:49,124 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:49:49,783 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:49:49,783 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:49:49,842 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-11 15:49:49,842 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-11 15:49:50,074 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:49:50,074 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:49:50,192 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:49:50,192 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:49:50,784 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:49:50,784 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:49:55,849 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:49:55,849 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:49:56,782 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:49:56,782 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:49:56,818 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-11 15:49:56,818 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-11 15:49:56,924 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:49:56,924 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:49:57,025 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:49:57,025 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:49:57,485 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:49:57,485 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:50:02,527 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:50:02,527 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:50:02,667 - INFO -test_login_excel_ddt_004 -74 - Some testcases are FAILED
+2026-06-11 15:50:02,667 - INFO -test_login_excel_ddt_004 -74 - Some testcases are FAILED
+2026-06-11 15:50:06,379 - WARNING -_process_logs -151 - The chromedriver version (148.0.7778.178) detected in PATH at C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\Scripts\chromedriver.exe might not be compatible with the detected chrome version (149.0.7827.54); currently, chromedriver 149.0.7827.55 is recommended for chrome 149.*, so it is advised to delete the driver in PATH and retry
+2026-06-11 15:50:06,379 - WARNING -_process_logs -151 - The chromedriver version (148.0.7778.178) detected in PATH at C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\Scripts\chromedriver.exe might not be compatible with the detected chrome version (149.0.7827.54); currently, chromedriver 149.0.7827.55 is recommended for chrome 149.*, so it is advised to delete the driver in PATH and retry
+2026-06-11 15:50:08,280 - INFO -test_verify_credkart_url_001 -158 - Testcase test_verify_credkart_url_001 is started
+2026-06-11 15:50:08,280 - INFO -test_verify_credkart_url_001 -158 - Testcase test_verify_credkart_url_001 is started
+2026-06-11 15:50:11,631 - INFO -test_verify_credkart_url_001 -160 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:50:11,631 - INFO -test_verify_credkart_url_001 -160 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:50:11,631 - INFO -test_verify_credkart_url_001 -161 - Checking driver title
+2026-06-11 15:50:11,631 - INFO -test_verify_credkart_url_001 -161 - Checking driver title
+2026-06-11 15:50:11,671 - INFO -test_verify_credkart_url_001 -163 - Testcase test_verify_credkart_url_001 is PASSED
+2026-06-11 15:50:11,671 - INFO -test_verify_credkart_url_001 -163 - Testcase test_verify_credkart_url_001 is PASSED
+2026-06-11 15:50:11,672 - INFO -test_verify_credkart_url_001 -164 - Taking screenshot
+2026-06-11 15:50:11,672 - INFO -test_verify_credkart_url_001 -164 - Taking screenshot
+2026-06-11 15:50:12,535 - INFO -test_verify_credkart_url_001 -171 - Testcase test_verify_credkart_url_001 is completed.
+2026-06-11 15:50:12,535 - INFO -test_verify_credkart_url_001 -171 - Testcase test_verify_credkart_url_001 is completed.
+2026-06-11 15:50:12,539 - INFO -test_credkart_login_002 -179 - Testcase test_credkart_login_002 is STARTED
+2026-06-11 15:50:12,539 - INFO -test_credkart_login_002 -179 - Testcase test_credkart_login_002 is STARTED
+2026-06-11 15:50:13,935 - INFO -test_credkart_login_002 -181 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:50:13,935 - INFO -test_credkart_login_002 -181 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:50:13,935 - INFO -test_credkart_login_002 -188 - Entering email Credencetest@test.com
+2026-06-11 15:50:13,935 - INFO -test_credkart_login_002 -188 - Entering email Credencetest@test.com
+2026-06-11 15:50:14,111 - INFO -test_credkart_login_002 -191 - Entering password
+2026-06-11 15:50:14,111 - INFO -test_credkart_login_002 -191 - Entering password
+2026-06-11 15:50:14,225 - INFO -test_credkart_login_002 -194 - Clicking on Login button
+2026-06-11 15:50:14,225 - INFO -test_credkart_login_002 -194 - Clicking on Login button
+2026-06-11 15:50:14,965 - INFO -test_credkart_login_002 -197 - Checking login info
+2026-06-11 15:50:14,965 - INFO -test_credkart_login_002 -197 - Checking login info
+2026-06-11 15:50:14,978 - INFO -test_credkart_login_002 -179 - Testcase test_credkart_login_002 is STARTED
+2026-06-11 15:50:14,978 - INFO -test_credkart_login_002 -179 - Testcase test_credkart_login_002 is STARTED
+2026-06-11 15:50:15,643 - INFO -test_credkart_login_002 -181 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:50:15,643 - INFO -test_credkart_login_002 -181 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:50:15,643 - INFO -test_credkart_login_002 -188 - Entering email Credencetest@test.com
+2026-06-11 15:50:15,643 - INFO -test_credkart_login_002 -188 - Entering email Credencetest@test.com
+2026-06-11 15:50:15,746 - INFO -test_credkart_login_002 -191 - Entering password
+2026-06-11 15:50:15,746 - INFO -test_credkart_login_002 -191 - Entering password
+2026-06-11 15:50:15,846 - INFO -test_credkart_login_002 -194 - Clicking on Login button
+2026-06-11 15:50:15,846 - INFO -test_credkart_login_002 -194 - Clicking on Login button
+2026-06-11 15:50:16,582 - INFO -test_credkart_login_002 -197 - Checking login info
+2026-06-11 15:50:16,582 - INFO -test_credkart_login_002 -197 - Checking login info
+2026-06-11 15:50:16,613 - INFO -test_Credekart_registration_003 -216 - Testcase test_Credekart_registration_003 is STARTED
+2026-06-11 15:50:16,613 - INFO -test_Credekart_registration_003 -216 - Testcase test_Credekart_registration_003 is STARTED
+2026-06-11 15:50:18,806 - INFO -test_Credekart_registration_003 -218 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:50:18,806 - INFO -test_Credekart_registration_003 -218 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:50:18,811 - INFO -test_Credekart_registration_003 -221 - Entering fake username zduran and mail data michaelbaxter@example.net
+2026-06-11 15:50:18,811 - INFO -test_Credekart_registration_003 -221 - Entering fake username zduran and mail data michaelbaxter@example.net
+2026-06-11 15:50:18,812 - INFO -test_Credekart_registration_003 -226 - Entering fake username zduran
+2026-06-11 15:50:18,812 - INFO -test_Credekart_registration_003 -226 - Entering fake username zduran
+2026-06-11 15:50:24,042 - INFO -test_Credekart_registration_003 -216 - Testcase test_Credekart_registration_003 is STARTED
+2026-06-11 15:50:24,042 - INFO -test_Credekart_registration_003 -216 - Testcase test_Credekart_registration_003 is STARTED
+2026-06-11 15:50:24,747 - INFO -test_Credekart_registration_003 -218 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:50:24,747 - INFO -test_Credekart_registration_003 -218 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:50:24,752 - INFO -test_Credekart_registration_003 -221 - Entering fake username morrisjennifer and mail data turnerchristian@example.org
+2026-06-11 15:50:24,752 - INFO -test_Credekart_registration_003 -221 - Entering fake username morrisjennifer and mail data turnerchristian@example.org
+2026-06-11 15:50:24,752 - INFO -test_Credekart_registration_003 -226 - Entering fake username morrisjennifer
+2026-06-11 15:50:24,752 - INFO -test_Credekart_registration_003 -226 - Entering fake username morrisjennifer
+2026-06-11 15:57:38,335 - WARNING -_process_logs -151 - The chromedriver version (148.0.7778.178) detected in PATH at C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\Scripts\chromedriver.exe might not be compatible with the detected chrome version (149.0.7827.54); currently, chromedriver 149.0.7827.55 is recommended for chrome 149.*, so it is advised to delete the driver in PATH and retry
+2026-06-11 15:57:38,335 - WARNING -_process_logs -151 - The chromedriver version (148.0.7778.178) detected in PATH at C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\Scripts\chromedriver.exe might not be compatible with the detected chrome version (149.0.7827.54); currently, chromedriver 149.0.7827.55 is recommended for chrome 149.*, so it is advised to delete the driver in PATH and retry
+2026-06-11 15:57:39,854 - INFO -test_login_excel_ddt_004 -26 - Testcase test_login_excel_ddt_004 started
+2026-06-11 15:57:39,854 - INFO -test_login_excel_ddt_004 -26 - Testcase test_login_excel_ddt_004 started
+2026-06-11 15:57:39,855 - INFO -test_login_excel_ddt_004 -28 - Reading data from excel
+2026-06-11 15:57:39,855 - INFO -test_login_excel_ddt_004 -28 - Reading data from excel
+2026-06-11 15:57:39,869 - INFO -test_login_excel_ddt_004 -30 - Number of total rows 5
+2026-06-11 15:57:39,869 - INFO -test_login_excel_ddt_004 -30 - Number of total rows 5
+2026-06-11 15:57:43,111 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:57:43,111 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:57:43,148 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-11 15:57:43,148 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-11 15:57:43,291 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:57:43,291 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:57:43,440 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:57:43,440 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:57:44,228 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:57:44,228 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:57:49,246 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:57:49,246 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:57:49,856 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:57:49,856 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:57:49,892 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-11 15:57:49,892 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-11 15:57:50,005 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:57:50,005 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:57:50,089 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:57:50,089 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:57:50,564 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:57:50,564 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:57:55,620 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:57:55,620 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:57:56,212 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:57:56,212 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:57:56,253 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-11 15:57:56,253 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-11 15:57:56,363 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:57:56,363 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:57:56,456 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:57:56,456 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:57:56,985 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:57:56,985 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:58:02,038 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:58:02,038 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:58:03,625 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:58:03,625 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:58:03,669 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-11 15:58:03,669 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-11 15:58:03,778 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:58:03,778 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:58:03,867 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:58:03,867 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:58:04,595 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:58:04,595 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:58:09,603 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:58:09,603 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:58:09,781 - INFO -test_login_excel_ddt_004 -74 - Some testcases are FAILED
+2026-06-11 15:58:09,781 - INFO -test_login_excel_ddt_004 -74 - Some testcases are FAILED
+2026-06-11 15:58:10,059 - INFO -test_login_excel_ddt_004 -26 - Testcase test_login_excel_ddt_004 started
+2026-06-11 15:58:10,059 - INFO -test_login_excel_ddt_004 -26 - Testcase test_login_excel_ddt_004 started
+2026-06-11 15:58:10,059 - INFO -test_login_excel_ddt_004 -28 - Reading data from excel
+2026-06-11 15:58:10,059 - INFO -test_login_excel_ddt_004 -28 - Reading data from excel
+2026-06-11 15:58:10,074 - INFO -test_login_excel_ddt_004 -30 - Number of total rows 5
+2026-06-11 15:58:10,074 - INFO -test_login_excel_ddt_004 -30 - Number of total rows 5
+2026-06-11 15:58:10,506 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:58:10,506 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:58:10,544 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-11 15:58:10,544 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-11 15:58:10,664 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:58:10,664 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:58:10,756 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:58:10,756 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:58:11,246 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:58:11,246 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:58:16,315 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:58:16,315 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:58:17,555 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:58:17,555 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:58:17,593 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-11 15:58:17,593 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-11 15:58:17,723 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:58:17,723 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:58:17,846 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:58:17,846 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:58:18,582 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:58:18,582 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:58:23,648 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:58:23,648 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:58:24,214 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:58:24,214 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:58:24,246 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-11 15:58:24,246 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-11 15:58:24,373 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:58:24,373 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:58:24,491 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:58:24,491 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:58:40,910 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:58:40,910 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:58:45,975 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:58:45,975 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:58:46,663 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:58:46,663 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:58:46,714 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-11 15:58:46,714 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-11 15:58:46,902 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:58:46,902 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 15:58:47,019 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:58:47,019 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 15:58:49,594 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:58:49,594 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 15:58:54,642 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:58:54,642 - INFO -test_login_excel_ddt_004 -57 - User login failed and taking screenshot
+2026-06-11 15:58:54,827 - INFO -test_login_excel_ddt_004 -74 - Some testcases are FAILED
+2026-06-11 15:58:54,827 - INFO -test_login_excel_ddt_004 -74 - Some testcases are FAILED
+2026-06-11 15:58:58,384 - WARNING -_process_logs -151 - The chromedriver version (148.0.7778.178) detected in PATH at C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\Scripts\chromedriver.exe might not be compatible with the detected chrome version (149.0.7827.54); currently, chromedriver 149.0.7827.55 is recommended for chrome 149.*, so it is advised to delete the driver in PATH and retry
+2026-06-11 15:58:58,384 - WARNING -_process_logs -151 - The chromedriver version (148.0.7778.178) detected in PATH at C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\Scripts\chromedriver.exe might not be compatible with the detected chrome version (149.0.7827.54); currently, chromedriver 149.0.7827.55 is recommended for chrome 149.*, so it is advised to delete the driver in PATH and retry
+2026-06-11 15:59:00,995 - INFO -test_verify_credkart_url_001 -158 - Testcase test_verify_credkart_url_001 is started
+2026-06-11 15:59:00,995 - INFO -test_verify_credkart_url_001 -158 - Testcase test_verify_credkart_url_001 is started
+2026-06-11 15:59:05,922 - INFO -test_verify_credkart_url_001 -160 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:59:05,922 - INFO -test_verify_credkart_url_001 -160 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:59:05,922 - INFO -test_verify_credkart_url_001 -161 - Checking driver title
+2026-06-11 15:59:05,922 - INFO -test_verify_credkart_url_001 -161 - Checking driver title
+2026-06-11 15:59:05,937 - INFO -test_verify_credkart_url_001 -163 - Testcase test_verify_credkart_url_001 is PASSED
+2026-06-11 15:59:05,937 - INFO -test_verify_credkart_url_001 -163 - Testcase test_verify_credkart_url_001 is PASSED
+2026-06-11 15:59:05,937 - INFO -test_verify_credkart_url_001 -164 - Taking screenshot
+2026-06-11 15:59:05,937 - INFO -test_verify_credkart_url_001 -164 - Taking screenshot
+2026-06-11 15:59:06,947 - INFO -test_verify_credkart_url_001 -171 - Testcase test_verify_credkart_url_001 is completed.
+2026-06-11 15:59:06,947 - INFO -test_verify_credkart_url_001 -171 - Testcase test_verify_credkart_url_001 is completed.
+2026-06-11 15:59:06,951 - INFO -test_credkart_login_002 -179 - Testcase test_credkart_login_002 is STARTED
+2026-06-11 15:59:06,951 - INFO -test_credkart_login_002 -179 - Testcase test_credkart_login_002 is STARTED
+2026-06-11 15:59:07,656 - INFO -test_credkart_login_002 -181 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:59:07,656 - INFO -test_credkart_login_002 -181 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:59:07,656 - INFO -test_credkart_login_002 -188 - Entering email Credencetest@test.com
+2026-06-11 15:59:07,656 - INFO -test_credkart_login_002 -188 - Entering email Credencetest@test.com
+2026-06-11 15:59:07,835 - INFO -test_credkart_login_002 -191 - Entering password
+2026-06-11 15:59:07,835 - INFO -test_credkart_login_002 -191 - Entering password
+2026-06-11 15:59:07,950 - INFO -test_credkart_login_002 -194 - Clicking on Login button
+2026-06-11 15:59:07,950 - INFO -test_credkart_login_002 -194 - Clicking on Login button
+2026-06-11 15:59:09,719 - INFO -test_credkart_login_002 -197 - Checking login info
+2026-06-11 15:59:09,719 - INFO -test_credkart_login_002 -197 - Checking login info
+2026-06-11 15:59:14,916 - INFO -test_credkart_login_002 -206 - User login failed and taking screenshot
+2026-06-11 15:59:14,916 - INFO -test_credkart_login_002 -206 - User login failed and taking screenshot
+2026-06-11 15:59:15,070 - INFO -test_credkart_login_002 -179 - Testcase test_credkart_login_002 is STARTED
+2026-06-11 15:59:15,070 - INFO -test_credkart_login_002 -179 - Testcase test_credkart_login_002 is STARTED
+2026-06-11 15:59:15,721 - INFO -test_credkart_login_002 -181 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:59:15,721 - INFO -test_credkart_login_002 -181 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:59:15,721 - INFO -test_credkart_login_002 -188 - Entering email Credencetest@test.com
+2026-06-11 15:59:15,721 - INFO -test_credkart_login_002 -188 - Entering email Credencetest@test.com
+2026-06-11 15:59:15,843 - INFO -test_credkart_login_002 -191 - Entering password
+2026-06-11 15:59:15,843 - INFO -test_credkart_login_002 -191 - Entering password
+2026-06-11 15:59:15,945 - INFO -test_credkart_login_002 -194 - Clicking on Login button
+2026-06-11 15:59:15,945 - INFO -test_credkart_login_002 -194 - Clicking on Login button
+2026-06-11 15:59:17,065 - INFO -test_credkart_login_002 -197 - Checking login info
+2026-06-11 15:59:17,065 - INFO -test_credkart_login_002 -197 - Checking login info
+2026-06-11 15:59:22,121 - INFO -test_credkart_login_002 -206 - User login failed and taking screenshot
+2026-06-11 15:59:22,121 - INFO -test_credkart_login_002 -206 - User login failed and taking screenshot
+2026-06-11 15:59:22,262 - INFO -test_Credekart_registration_003 -216 - Testcase test_Credekart_registration_003 is STARTED
+2026-06-11 15:59:22,262 - INFO -test_Credekart_registration_003 -216 - Testcase test_Credekart_registration_003 is STARTED
+2026-06-11 15:59:22,975 - INFO -test_Credekart_registration_003 -218 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:59:22,975 - INFO -test_Credekart_registration_003 -218 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:59:22,983 - INFO -test_Credekart_registration_003 -221 - Entering fake username christopherhill and mail data megan31@example.com
+2026-06-11 15:59:22,983 - INFO -test_Credekart_registration_003 -221 - Entering fake username christopherhill and mail data megan31@example.com
+2026-06-11 15:59:22,983 - INFO -test_Credekart_registration_003 -226 - Entering fake username christopherhill
+2026-06-11 15:59:22,983 - INFO -test_Credekart_registration_003 -226 - Entering fake username christopherhill
+2026-06-11 15:59:28,117 - INFO -test_Credekart_registration_003 -216 - Testcase test_Credekart_registration_003 is STARTED
+2026-06-11 15:59:28,117 - INFO -test_Credekart_registration_003 -216 - Testcase test_Credekart_registration_003 is STARTED
+2026-06-11 15:59:28,793 - INFO -test_Credekart_registration_003 -218 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:59:28,793 - INFO -test_Credekart_registration_003 -218 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 15:59:28,805 - INFO -test_Credekart_registration_003 -221 - Entering fake username beckerjohn and mail data schultzheather@example.com
+2026-06-11 15:59:28,805 - INFO -test_Credekart_registration_003 -221 - Entering fake username beckerjohn and mail data schultzheather@example.com
+2026-06-11 15:59:28,805 - INFO -test_Credekart_registration_003 -226 - Entering fake username beckerjohn
+2026-06-11 15:59:28,805 - INFO -test_Credekart_registration_003 -226 - Entering fake username beckerjohn
+2026-06-11 23:17:45,202 - WARNING -_process_logs -151 - The chromedriver version (148.0.7778.178) detected in PATH at C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\Scripts\chromedriver.exe might not be compatible with the detected chrome version (149.0.7827.54); currently, chromedriver 149.0.7827.55 is recommended for chrome 149.*, so it is advised to delete the driver in PATH and retry
+2026-06-11 23:17:45,202 - WARNING -_process_logs -151 - The chromedriver version (148.0.7778.178) detected in PATH at C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\Scripts\chromedriver.exe might not be compatible with the detected chrome version (149.0.7827.54); currently, chromedriver 149.0.7827.55 is recommended for chrome 149.*, so it is advised to delete the driver in PATH and retry
+2026-06-11 23:18:01,722 - INFO -test_login_excel_ddt_004 -26 - Testcase test_login_excel_ddt_004 started
+2026-06-11 23:18:01,722 - INFO -test_login_excel_ddt_004 -26 - Testcase test_login_excel_ddt_004 started
+2026-06-11 23:18:01,722 - INFO -test_login_excel_ddt_004 -28 - Reading data from excel
+2026-06-11 23:18:01,722 - INFO -test_login_excel_ddt_004 -28 - Reading data from excel
+2026-06-11 23:18:01,778 - INFO -test_login_excel_ddt_004 -30 - Number of total rows 5
+2026-06-11 23:18:01,778 - INFO -test_login_excel_ddt_004 -30 - Number of total rows 5
+2026-06-11 23:18:02,800 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 23:18:02,800 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 23:18:02,826 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-11 23:18:02,826 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-11 23:18:03,826 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 23:18:03,826 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 23:18:03,981 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 23:18:03,981 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 23:18:04,372 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 23:18:04,372 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 23:18:09,407 - INFO -test_login_excel_ddt_004 -57 - User login fail and taking screenshot
+2026-06-11 23:18:09,407 - INFO -test_login_excel_ddt_004 -57 - User login fail and taking screenshot
+2026-06-11 23:18:10,959 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 23:18:10,959 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 23:18:11,015 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-11 23:18:11,015 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-11 23:18:11,173 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 23:18:11,173 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 23:18:11,305 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 23:18:11,305 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 23:18:11,605 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 23:18:11,605 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 23:18:16,673 - INFO -test_login_excel_ddt_004 -57 - User login fail and taking screenshot
+2026-06-11 23:18:16,673 - INFO -test_login_excel_ddt_004 -57 - User login fail and taking screenshot
+2026-06-11 23:18:17,171 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 23:18:17,171 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 23:18:17,233 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-11 23:18:17,233 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-11 23:18:17,365 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 23:18:17,365 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 23:18:17,512 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 23:18:17,512 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 23:18:18,668 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 23:18:18,668 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 23:18:24,098 - INFO -test_login_excel_ddt_004 -57 - User login fail and taking screenshot
+2026-06-11 23:18:24,098 - INFO -test_login_excel_ddt_004 -57 - User login fail and taking screenshot
+2026-06-11 23:18:25,280 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 23:18:25,280 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 23:18:25,330 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-11 23:18:25,330 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-11 23:18:25,602 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 23:18:25,602 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 23:18:25,749 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 23:18:25,749 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 23:18:26,090 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 23:18:26,090 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 23:18:31,112 - INFO -test_login_excel_ddt_004 -57 - User login fail and taking screenshot
+2026-06-11 23:18:31,112 - INFO -test_login_excel_ddt_004 -57 - User login fail and taking screenshot
+2026-06-11 23:18:31,304 - INFO -test_login_excel_ddt_004 -74 - Some testcases are FAILED
+2026-06-11 23:18:31,304 - INFO -test_login_excel_ddt_004 -74 - Some testcases are FAILED
+2026-06-11 23:18:31,820 - INFO -test_login_excel_ddt_004 -26 - Testcase test_login_excel_ddt_004 started
+2026-06-11 23:18:31,820 - INFO -test_login_excel_ddt_004 -26 - Testcase test_login_excel_ddt_004 started
+2026-06-11 23:18:31,820 - INFO -test_login_excel_ddt_004 -28 - Reading data from excel
+2026-06-11 23:18:31,820 - INFO -test_login_excel_ddt_004 -28 - Reading data from excel
+2026-06-11 23:18:31,835 - INFO -test_login_excel_ddt_004 -30 - Number of total rows 5
+2026-06-11 23:18:31,835 - INFO -test_login_excel_ddt_004 -30 - Number of total rows 5
+2026-06-11 23:18:32,223 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 23:18:32,223 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 23:18:32,284 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-11 23:18:32,284 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-11 23:18:32,419 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 23:18:32,419 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 23:18:32,538 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 23:18:32,538 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 23:18:33,069 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 23:18:33,069 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 23:18:38,142 - INFO -test_login_excel_ddt_004 -57 - User login fail and taking screenshot
+2026-06-11 23:18:38,142 - INFO -test_login_excel_ddt_004 -57 - User login fail and taking screenshot
+2026-06-11 23:18:40,113 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 23:18:40,113 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 23:18:40,164 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-11 23:18:40,164 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-11 23:18:40,431 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 23:18:40,431 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 23:18:40,786 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 23:18:40,786 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 23:18:41,252 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 23:18:41,252 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 23:18:46,308 - INFO -test_login_excel_ddt_004 -57 - User login fail and taking screenshot
+2026-06-11 23:18:46,308 - INFO -test_login_excel_ddt_004 -57 - User login fail and taking screenshot
+2026-06-11 23:18:46,678 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 23:18:46,678 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 23:18:46,737 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-11 23:18:46,737 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com
+2026-06-11 23:18:46,859 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 23:18:46,859 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 23:18:46,986 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 23:18:46,986 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 23:18:47,299 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 23:18:47,299 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 23:18:52,367 - INFO -test_login_excel_ddt_004 -57 - User login fail and taking screenshot
+2026-06-11 23:18:52,367 - INFO -test_login_excel_ddt_004 -57 - User login fail and taking screenshot
+2026-06-11 23:18:52,752 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 23:18:52,752 - INFO -test_login_excel_ddt_004 -35 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 23:18:52,803 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-11 23:18:52,803 - INFO -test_login_excel_ddt_004 -39 - Entering email Credencetest@test.com11
+2026-06-11 23:18:52,965 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 23:18:52,965 - INFO -test_login_excel_ddt_004 -41 - Entering password
+2026-06-11 23:18:53,145 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 23:18:53,145 - INFO -test_login_excel_ddt_004 -43 - Clicking on login button
+2026-06-11 23:18:56,455 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 23:18:56,455 - INFO -test_login_excel_ddt_004 -45 - Checking login status
+2026-06-11 23:19:01,523 - INFO -test_login_excel_ddt_004 -57 - User login fail and taking screenshot
+2026-06-11 23:19:01,523 - INFO -test_login_excel_ddt_004 -57 - User login fail and taking screenshot
+2026-06-11 23:19:01,688 - INFO -test_login_excel_ddt_004 -74 - Some testcases are FAILED
+2026-06-11 23:19:01,688 - INFO -test_login_excel_ddt_004 -74 - Some testcases are FAILED
+2026-06-11 23:19:06,862 - WARNING -_process_logs -151 - The chromedriver version (148.0.7778.178) detected in PATH at C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\Scripts\chromedriver.exe might not be compatible with the detected chrome version (149.0.7827.54); currently, chromedriver 149.0.7827.55 is recommended for chrome 149.*, so it is advised to delete the driver in PATH and retry
+2026-06-11 23:19:06,862 - WARNING -_process_logs -151 - The chromedriver version (148.0.7778.178) detected in PATH at C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\Scripts\chromedriver.exe might not be compatible with the detected chrome version (149.0.7827.54); currently, chromedriver 149.0.7827.55 is recommended for chrome 149.*, so it is advised to delete the driver in PATH and retry
+2026-06-11 23:19:09,390 - INFO -test_verify_credkart_url_001 -158 - Testcase test_verify_credkart_url_001 is started
+2026-06-11 23:19:09,390 - INFO -test_verify_credkart_url_001 -158 - Testcase test_verify_credkart_url_001 is started
+2026-06-11 23:19:12,976 - INFO -test_verify_credkart_url_001 -160 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 23:19:12,976 - INFO -test_verify_credkart_url_001 -160 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 23:19:12,976 - INFO -test_verify_credkart_url_001 -161 - Checking driver title
+2026-06-11 23:19:12,976 - INFO -test_verify_credkart_url_001 -161 - Checking driver title
+2026-06-11 23:19:13,024 - INFO -test_verify_credkart_url_001 -163 - Testcase test_verify_credkart_url_001 is PASSED
+2026-06-11 23:19:13,024 - INFO -test_verify_credkart_url_001 -163 - Testcase test_verify_credkart_url_001 is PASSED
+2026-06-11 23:19:13,025 - INFO -test_verify_credkart_url_001 -164 - Taking screenshot
+2026-06-11 23:19:13,025 - INFO -test_verify_credkart_url_001 -164 - Taking screenshot
+2026-06-11 23:19:14,066 - INFO -test_verify_credkart_url_001 -171 - Testcase test_verify_credkart_url_001 is completed.
+2026-06-11 23:19:14,066 - INFO -test_verify_credkart_url_001 -171 - Testcase test_verify_credkart_url_001 is completed.
+2026-06-11 23:19:14,074 - INFO -test_credkart_login_002 -179 - Testcase test_credkart_login_002 is STARTED
+2026-06-11 23:19:14,074 - INFO -test_credkart_login_002 -179 - Testcase test_credkart_login_002 is STARTED
+2026-06-11 23:19:14,343 - INFO -test_credkart_login_002 -181 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 23:19:14,343 - INFO -test_credkart_login_002 -181 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 23:19:14,344 - INFO -test_credkart_login_002 -188 - Entering email Credencetest@test.com
+2026-06-11 23:19:14,344 - INFO -test_credkart_login_002 -188 - Entering email Credencetest@test.com
+2026-06-11 23:19:14,568 - INFO -test_credkart_login_002 -191 - Entering password
+2026-06-11 23:19:14,568 - INFO -test_credkart_login_002 -191 - Entering password
+2026-06-11 23:19:14,676 - INFO -test_credkart_login_002 -194 - Clicking on Login button
+2026-06-11 23:19:14,676 - INFO -test_credkart_login_002 -194 - Clicking on Login button
+2026-06-11 23:19:14,989 - INFO -test_credkart_login_002 -197 - Checking login info
+2026-06-11 23:19:14,989 - INFO -test_credkart_login_002 -197 - Checking login info
+2026-06-11 23:19:20,000 - INFO -test_credkart_login_002 -206 - User login failed and taking screenshot
+2026-06-11 23:19:20,000 - INFO -test_credkart_login_002 -206 - User login failed and taking screenshot
+2026-06-11 23:19:20,154 - INFO -test_credkart_login_002 -179 - Testcase test_credkart_login_002 is STARTED
+2026-06-11 23:19:20,154 - INFO -test_credkart_login_002 -179 - Testcase test_credkart_login_002 is STARTED
+2026-06-11 23:19:20,413 - INFO -test_credkart_login_002 -181 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 23:19:20,413 - INFO -test_credkart_login_002 -181 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 23:19:20,414 - INFO -test_credkart_login_002 -188 - Entering email Credencetest@test.com
+2026-06-11 23:19:20,414 - INFO -test_credkart_login_002 -188 - Entering email Credencetest@test.com
+2026-06-11 23:19:20,545 - INFO -test_credkart_login_002 -191 - Entering password
+2026-06-11 23:19:20,545 - INFO -test_credkart_login_002 -191 - Entering password
+2026-06-11 23:19:20,651 - INFO -test_credkart_login_002 -194 - Clicking on Login button
+2026-06-11 23:19:20,651 - INFO -test_credkart_login_002 -194 - Clicking on Login button
+2026-06-11 23:19:20,934 - INFO -test_credkart_login_002 -197 - Checking login info
+2026-06-11 23:19:20,934 - INFO -test_credkart_login_002 -197 - Checking login info
+2026-06-11 23:19:26,010 - INFO -test_credkart_login_002 -206 - User login failed and taking screenshot
+2026-06-11 23:19:26,010 - INFO -test_credkart_login_002 -206 - User login failed and taking screenshot
+2026-06-11 23:19:26,187 - INFO -test_Credekart_registration_003 -216 - Testcase test_Credekart_registration_003 is STARTED
+2026-06-11 23:19:26,187 - INFO -test_Credekart_registration_003 -216 - Testcase test_Credekart_registration_003 is STARTED
+2026-06-11 23:19:26,383 - INFO -test_Credekart_registration_003 -218 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 23:19:26,383 - INFO -test_Credekart_registration_003 -218 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 23:19:26,433 - INFO -test_Credekart_registration_003 -221 - Entering fake username sanchezmarcus and mail data richardsonmaria@example.net
+2026-06-11 23:19:26,433 - INFO -test_Credekart_registration_003 -221 - Entering fake username sanchezmarcus and mail data richardsonmaria@example.net
+2026-06-11 23:19:26,434 - INFO -test_Credekart_registration_003 -225 - Entering fake username sanchezmarcus
+2026-06-11 23:19:26,434 - INFO -test_Credekart_registration_003 -225 - Entering fake username sanchezmarcus
+2026-06-11 23:19:31,632 - INFO -test_Credekart_registration_003 -216 - Testcase test_Credekart_registration_003 is STARTED
+2026-06-11 23:19:31,632 - INFO -test_Credekart_registration_003 -216 - Testcase test_Credekart_registration_003 is STARTED
+2026-06-11 23:19:31,851 - INFO -test_Credekart_registration_003 -218 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 23:19:31,851 - INFO -test_Credekart_registration_003 -218 - Opening browser and getting https://automation.credence.in/login
+2026-06-11 23:19:31,864 - INFO -test_Credekart_registration_003 -221 - Entering fake username nicholasperez and mail data tyler23@example.org
+2026-06-11 23:19:31,864 - INFO -test_Credekart_registration_003 -221 - Entering fake username nicholasperez and mail data tyler23@example.org
+2026-06-11 23:19:31,864 - INFO -test_Credekart_registration_003 -225 - Entering fake username nicholasperez
+2026-06-11 23:19:31,864 - INFO -test_Credekart_registration_003 -225 - Entering fake username nicholasperez

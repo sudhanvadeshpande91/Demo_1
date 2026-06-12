@@ -1,0 +1,7 @@
+[33mWARNING [0m selenium.webdriver.common.selenium_manager:selenium_manager.py:151 The chromedriver version (148.0.7778.178) detected in PATH at C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\Scripts\chromedriver.exe might not be compatible with the detected chrome version (149.0.7827.54); currently, chromedriver 149.0.7827.55 is recommended for chrome 149.*, so it is advised to delete the driver in PATH and retry
+[32mINFO    [0m root:test_Credkart_userprofile_01.py:158 Testcase test_verify_credkart_url_001 is started
+[32mINFO    [0m root:test_Credkart_userprofile_01.py:160 Opening browser and getting https://automation.credence.in/login
+[32mINFO    [0m root:test_Credkart_userprofile_01.py:161 Checking driver title
+[32mINFO    [0m root:test_Credkart_userprofile_01.py:163 Testcase test_verify_credkart_url_001 is PASSED
+[32mINFO    [0m root:test_Credkart_userprofile_01.py:164 Taking screenshot
+[32mINFO    [0m root:test_Credkart_userprofile_01.py:171 Testcase test_verify_credkart_url_001 is completed.

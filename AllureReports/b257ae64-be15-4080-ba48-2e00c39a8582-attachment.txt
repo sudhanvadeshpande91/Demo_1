@@ -1,0 +1,4 @@
+[32mINFO    [0m root:test_Credkart_userprofile_01.py:216 Testcase test_Credekart_registration_003 is STARTED
+[32mINFO    [0m root:test_Credkart_userprofile_01.py:218 Opening browser and getting https://automation.credence.in/login
+[32mINFO    [0m root:test_Credkart_userprofile_01.py:221 Entering fake username sanchezmarcus and mail data richardsonmaria@example.net
+[32mINFO    [0m root:test_Credkart_userprofile_01.py:225 Entering fake username sanchezmarcus

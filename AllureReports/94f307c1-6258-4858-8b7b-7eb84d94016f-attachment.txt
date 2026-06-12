@@ -1,0 +1,57 @@
+[33mWARNING [0m selenium.webdriver.common.selenium_manager:selenium_manager.py:151 The chromedriver version (148.0.7778.178) detected in PATH at C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\Scripts\chromedriver.exe might not be compatible with the detected chrome version (149.0.7827.54); currently, chromedriver 149.0.7827.55 is recommended for chrome 149.*, so it is advised to delete the driver in PATH and retry
+[32mINFO    [0m root:test_Credkart_Login_Excel_002.py:26 Testcase test_login_excel_ddt_004 started
+[32mINFO    [0m root:test_Credkart_Login_Excel_002.py:28 Reading data from excel
+[32mINFO    [0m root:test_Credkart_Login_Excel_002.py:30 Number of total rows 5
+[32mINFO    [0m root:test_Credkart_Login_Excel_002.py:35 Opening browser and getting https://automation.credence.in/login
+[32mINFO    [0m root:test_Credkart_Login_Excel_002.py:39 Entering email Credencetest@test.com
+[32mINFO    [0m root:test_Credkart_Login_Excel_002.py:41 Entering password
+[32mINFO    [0m root:test_Credkart_Login_Excel_002.py:43 Clicking on login button
+[32mINFO    [0m root:test_Credkart_Login_Excel_002.py:45 Checking login status
+[32mINFO    [0m root:test_Credkart_Login_Excel_002.py:57 User login fail and taking screenshot
+[32mINFO    [0m root:test_Credkart_Login_Excel_002.py:35 Opening browser and getting https://automation.credence.in/login
+[32mINFO    [0m root:test_Credkart_Login_Excel_002.py:39 Entering email Credencetest@test.com11
+[32mINFO    [0m root:test_Credkart_Login_Excel_002.py:41 Entering password
+[32mINFO    [0m root:test_Credkart_Login_Excel_002.py:43 Clicking on login button
+[32mINFO    [0m root:test_Credkart_Login_Excel_002.py:45 Checking login status
+[32mINFO    [0m root:test_Credkart_Login_Excel_002.py:57 User login fail and taking screenshot
+[32mINFO    [0m root:test_Credkart_Login_Excel_002.py:35 Opening browser and getting https://automation.credence.in/login
+[32mINFO    [0m root:test_Credkart_Login_Excel_002.py:39 Entering email Credencetest@test.com
+[32mINFO    [0m root:test_Credkart_Login_Excel_002.py:41 Entering password
+[32mINFO    [0m root:test_Credkart_Login_Excel_002.py:43 Clicking on login button
+[32mINFO    [0m root:test_Credkart_Login_Excel_002.py:45 Checking login status
+[32mINFO    [0m root:test_Credkart_Login_Excel_002.py:57 User login fail and taking screenshot
+[32mINFO    [0m root:test_Credkart_Login_Excel_002.py:35 Opening browser and getting https://automation.credence.in/login
+[32mINFO    [0m root:test_Credkart_Login_Excel_002.py:39 Entering email Credencetest@test.com11
+[32mINFO    [0m root:test_Credkart_Login_Excel_002.py:41 Entering password
+[32mINFO    [0m root:test_Credkart_Login_Excel_002.py:43 Clicking on login button
+[32mINFO    [0m root:test_Credkart_Login_Excel_002.py:45 Checking login status
+[32mINFO    [0m root:test_Credkart_Login_Excel_002.py:57 User login fail and taking screenshot
+[32mINFO    [0m root:test_Credkart_Login_Excel_002.py:74 Some testcases are FAILED
+[32mINFO    [0m root:test_Credkart_Login_Excel_002.py:26 Testcase test_login_excel_ddt_004 started
+[32mINFO    [0m root:test_Credkart_Login_Excel_002.py:28 Reading data from excel
+[32mINFO    [0m root:test_Credkart_Login_Excel_002.py:30 Number of total rows 5
+[32mINFO    [0m root:test_Credkart_Login_Excel_002.py:35 Opening browser and getting https://automation.credence.in/login
+[32mINFO    [0m root:test_Credkart_Login_Excel_002.py:39 Entering email Credencetest@test.com
+[32mINFO    [0m root:test_Credkart_Login_Excel_002.py:41 Entering password
+[32mINFO    [0m root:test_Credkart_Login_Excel_002.py:43 Clicking on login button
+[32mINFO    [0m root:test_Credkart_Login_Excel_002.py:45 Checking login status
+[32mINFO    [0m root:test_Credkart_Login_Excel_002.py:57 User login fail and taking screenshot
+[32mINFO    [0m root:test_Credkart_Login_Excel_002.py:35 Opening browser and getting https://automation.credence.in/login
+[32mINFO    [0m root:test_Credkart_Login_Excel_002.py:39 Entering email Credencetest@test.com11
+[32mINFO    [0m root:test_Credkart_Login_Excel_002.py:41 Entering password
+[32mINFO    [0m root:test_Credkart_Login_Excel_002.py:43 Clicking on login button
+[32mINFO    [0m root:test_Credkart_Login_Excel_002.py:45 Checking login status
+[32mINFO    [0m root:test_Credkart_Login_Excel_002.py:57 User login fail and taking screenshot
+[32mINFO    [0m root:test_Credkart_Login_Excel_002.py:35 Opening browser and getting https://automation.credence.in/login
+[32mINFO    [0m root:test_Credkart_Login_Excel_002.py:39 Entering email Credencetest@test.com
+[32mINFO    [0m root:test_Credkart_Login_Excel_002.py:41 Entering password
+[32mINFO    [0m root:test_Credkart_Login_Excel_002.py:43 Clicking on login button
+[32mINFO    [0m root:test_Credkart_Login_Excel_002.py:45 Checking login status
+[32mINFO    [0m root:test_Credkart_Login_Excel_002.py:57 User login fail and taking screenshot
+[32mINFO    [0m root:test_Credkart_Login_Excel_002.py:35 Opening browser and getting https://automation.credence.in/login
+[32mINFO    [0m root:test_Credkart_Login_Excel_002.py:39 Entering email Credencetest@test.com11
+[32mINFO    [0m root:test_Credkart_Login_Excel_002.py:41 Entering password
+[32mINFO    [0m root:test_Credkart_Login_Excel_002.py:43 Clicking on login button
+[32mINFO    [0m root:test_Credkart_Login_Excel_002.py:45 Checking login status
+[32mINFO    [0m root:test_Credkart_Login_Excel_002.py:57 User login fail and taking screenshot
+[32mINFO    [0m root:test_Credkart_Login_Excel_002.py:74 Some testcases are FAILED
